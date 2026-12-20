@@ -34,6 +34,7 @@ create table kapukai_intake_v1.audit (
  event text not null check(event in ('consent','withdrawal','received','retrieved','lead')), item uuid,
  at timestamptz not null default clock_timestamp()
 );
+create index intake_audit_actor_event_at on kapukai_intake_v1.audit(uid,event,at);
 alter table kapukai_intake_v1.control enable row level security;
 alter table kapukai_intake_v1.members enable row level security;
 alter table kapukai_intake_v1.fixtures enable row level security;
@@ -49,13 +50,16 @@ create function kapukai_intake_v1.actor(require_consent boolean default true) re
 language plpgsql security definer set search_path=pg_catalog as $$
 declare u uuid:=auth.uid(); m text;
 begin
- select mode into m from kapukai_intake_v1.control where singleton;
+ -- Shared gate lock makes an operator's close wait for an in-flight transaction.
+ select mode into m from kapukai_intake_v1.control where singleton for share;
  if u is null or m is null or m='closed' or coalesce((auth.jwt()->>'is_anonymous')::boolean,false)
  or not exists(select 1 from auth.users a join auth.sessions s on s.user_id=a.id
    where a.id=u and a.email_confirmed_at is not null and not coalesce(a.is_anonymous,false)
    and s.id::text=auth.jwt()->>'session_id' and (s.not_after is null or s.not_after>clock_timestamp()))
- or not exists(select 1 from kapukai_intake_v1.members x where x.uid=u and x.enabled and x.synthetic=(m='synthetic'))
+ or not exists(select 1 from kapukai_intake_v1.members x where x.uid=u and x.enabled and x.synthetic=(m='synthetic') for share)
  then raise exception 'Intake unavailable or access denied' using errcode='42501'; end if;
+ -- Serialize consent and all account operations, including retries and revocation.
+ perform pg_advisory_xact_lock(hashtextextended(u::text,217));
  if require_consent and not exists(select 1 from kapukai_intake_v1.consents c where c.uid=u and c.withdrawn_at is null)
  then raise exception 'Consent required' using errcode='42501'; end if;
  return u;
@@ -66,12 +70,17 @@ create function kapukai_intake_v1.consent(accept boolean) returns void language 
 declare u uuid:=kapukai_intake_v1.actor(false);
 begin
  if accept is true then
+ -- Never block withdrawal; prevent repetitive re-consent from growing the audit without bound.
+ if (select count(*) from kapukai_intake_v1.audit where uid=u and event='consent' and at>clock_timestamp()-interval '24 hours')>=20
+ and not exists(select 1 from kapukai_intake_v1.consents where uid=u and withdrawn_at is null)
+ then raise exception 'Consent rate limit reached'; end if;
  insert into kapukai_intake_v1.consents values(u,'intake-private-v1',clock_timestamp(),null)
- on conflict(uid) do update set accepted_at=excluded.accepted_at,withdrawn_at=null;
- insert into kapukai_intake_v1.audit(uid,event) values(u,'consent');
+ on conflict(uid) do update set accepted_at=excluded.accepted_at,withdrawn_at=null
+ where kapukai_intake_v1.consents.withdrawn_at is not null;
+ if found then insert into kapukai_intake_v1.audit(uid,event) values(u,'consent'); end if;
  elsif accept is false then
- update kapukai_intake_v1.consents set withdrawn_at=clock_timestamp() where uid=u;
- insert into kapukai_intake_v1.audit(uid,event) values(u,'withdrawal');
+ update kapukai_intake_v1.consents set withdrawn_at=clock_timestamp() where uid=u and withdrawn_at is null;
+ if found then insert into kapukai_intake_v1.audit(uid,event) values(u,'withdrawal'); end if;
  else raise exception 'Explicit consent decision required'; end if;
 end $$;
 create function kapukai_intake_v1.receipt(o kapukai_intake_v1.originals) returns jsonb
@@ -111,6 +120,9 @@ create function kapukai_intake_v1.get_original(eid uuid) returns jsonb language 
 declare u uuid:=kapukai_intake_v1.actor(false); o kapukai_intake_v1.originals;
 begin select * into o from kapukai_intake_v1.originals where uid=u and id=eid;
 if not found then raise exception 'Evidence unavailable' using errcode='42501'; end if;
+if (select count(*) from kapukai_intake_v1.audit where uid=u and event='retrieved' and at>clock_timestamp()-interval '24 hours')>=100
+then raise exception 'Download rate limit reached'; end if;
+if encode(sha256(o.content),'hex') is distinct from o.sha256 then raise exception 'Original integrity mismatch'; end if;
 insert into kapukai_intake_v1.audit(uid,event,item) values(u,'retrieved',eid);
 return kapukai_intake_v1.receipt(o)||jsonb_build_object('payload',encode(o.content,'base64')); end $$;
 create function kapukai_intake_v1.add_lead(eid uuid,kind text,location text,description text) returns uuid language plpgsql security definer set search_path=pg_catalog as $$
