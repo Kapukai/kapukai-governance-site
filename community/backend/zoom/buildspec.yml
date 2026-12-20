@@ -1,0 +1,11 @@
+version: 0.2
+phases:
+  install:
+    runtime-versions:
+      nodejs: 22
+  build:
+    commands:
+      - node --test community/backend/zoom/signup.test.mjs
+      - node --check community/public/join/zoom/app.js
+      - python3 -B community/backend/zoom/installer/test_install.py
+      - cd community/public/join/zoom && sha256sum index.html style.css app.js
