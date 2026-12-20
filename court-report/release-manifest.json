@@ -11,8 +11,8 @@
   "vercel_url": "https://kapukai-court-report.vercel.app/court-report/",
   "canonical_url": "https://kapukai.org/court-report/",
   "checked_utc": "2026-12-20T21:44:55Z",
-  "release_state": "Vercel viewer verified. Branded installation pending.",
-  "canonical_preflight": "HTTP 404 from nginx on 2026-12-20. No SSH identity in execution environment. Verify again before install.",
+  "release_state": "Branded public viewer and brief live. Both verified in Chrome.",
+  "canonical_preflight": "Initial nginx HTTP 404 before publication. Resolved in the subsequent public browser check.",
   "checks": {
     "source_tests": 20,
     "public_viewer_tests": 6,
@@ -49,5 +49,14 @@
     "fonts/manrope-OFL.txt": "58172e0c0fac2cda8a37b348164bb55e44b0e69051e557e92b1d3f6910141f7b",
     "fonts/sourcesans3-OFL.txt": "56af9b9c6715597e458284a474dc118a50a4150e9d547c70f7b4a33c3e6a9328",
     "index.html": "6c43402bc403997ebeb2ef6036b3a8411dceea33720f935b46b4949a890973dd"
+  },
+  "canonical_verification": {
+    "checked_utc": "2026-12-20T21:50:05Z",
+    "edition": "v18",
+    "dataset_sha256_prefix": "035c0ce0c4",
+    "full_url": "https://kapukai.org/court-report/",
+    "brief_url": "https://kapukai.org/court-report/?brief=1",
+    "result": "The branded URLs opened without a login prompt. The 60-scene viewer rendered the map and completed its edition check. Music enabled and First Light advanced to 00:05. Next slide and official source links worked. The 8-scene brief enabled music and advanced automatically to scene 2. The return link reopened the full viewer.",
+    "limits": "No installer log or separate host filesystem comparison was obtained here. This records the public browser checks. No Zoom participant audio test."
   }
 }
