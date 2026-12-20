@@ -1,0 +1,18 @@
+{
+  "title": "Kapukai Zoom workshop signup",
+  "canonical_url": "https://kapukai.org/join/zoom/",
+  "vercel_url": "https://kapukai-community-bes5gmt76-kapukais-projects.vercel.app/join/zoom/",
+  "public_vercel_alias": "https://kapukai-zoom-workshops.vercel.app/join/zoom/",
+  "source_commit": "b5fc2e60c623f58ddbb010709486a3dad1e0e89c",
+  "git_repository": "Kapukai/kapukai-governance-site",
+  "git_branch": "release/join-zoom-v1",
+  "vercel_deployment": "dpl_2qLwBgdEu759HUxAgjx135u9o7gr",
+  "vercel_project_id": "prj_1N60v57J07z0og2hJRzL0UkkT6kU",
+  "checked_utc": "2026-12-20T22:51:06.888981+00:00",
+  "verification": "Vercel deployment and alias matched three files. Live Chrome verified slot controls. Branded route returned 404. Pending host installation. Live mail delivery unverified.",
+  "files": {
+    "app.js": "dffcc6d84caa71feb19c82a53fe5b4382ddf67b111068158c110b2fa62868c88",
+    "index.html": "800b9aaebd9121c6f26e59cdfdffe1a95b75c7c4d44f05c1fa8cefbc7f821be4",
+    "style.css": "52146df6fd069bd97891c6393ccf741dd716aa48f60c47c8e256915c38a3c970"
+  }
+}
