@@ -343,9 +343,9 @@
   },
   {
     "file": "pilot/index.html",
-    "size": 7936,
-    "sha": "a6a5019cd5214d48f683c9768024f4f6214c28f2",
-    "sha256": "942ec96678140abf2ab493caf1e7aa8d2ddb0b43938e47c9f542c42acdc6ccc4"
+    "size": 8138,
+    "sha": "f18c53f5535dd8823a98a634037eca791a25a846",
+    "sha256": "96593c5e91e5218c1fcce7d3a843dd0e5b776a1701c6b8d2b1426f2fc3dd8ca0"
   },
   {
     "file": "pilot/pools/density.js",
@@ -384,6 +384,36 @@
     "sha256": "57a5205fa3634071338ac4b8c4a3875498ec2118db17c9c618e259745d494b87"
   },
   {
+    "file": "pilot/repair/index.html",
+    "size": 8818,
+    "sha": "4c75b29931cf0337b9ffa3ab0ee2e91146e8b755",
+    "sha256": "1aa40fb377ab20dd8c48a9372ae2e12f657662a2deaed3756695ebaa88be5bf1"
+  },
+  {
+    "file": "pilot/repair/loop.js",
+    "size": 5677,
+    "sha": "f4bd02f189800166fecce7eaf7b9f5bdece9ef50",
+    "sha256": "8d77ae6e1595cfa208dd238bcccc419260fece72ce6a6d2561501e2b2a2aae2e"
+  },
+  {
+    "file": "pilot/repair/signal.png",
+    "size": 1857812,
+    "sha": "9dbd3b40046e329c79af0c3b42bcfb2d9148d930",
+    "sha256": "ec5d0d959fb77acf491a54ae09798dc18a2ca5538ba0a9aa2c83e4e14ad7a72a"
+  },
+  {
+    "file": "pilot/repair/style.css",
+    "size": 3953,
+    "sha": "6b87f3d9a116fcac8cc331f860198bd0c91581c0",
+    "sha256": "7d018c84537112da3518afea6141b877d9fd95ba288371b222c884a7f8c88baa"
+  },
+  {
+    "file": "pilot/repair/view.js",
+    "size": 4952,
+    "sha": "36e8805cb166612b1bc67f15075750c2e2c807e5",
+    "sha256": "dee177c23113828ad2f910423c5e54d805fafcd362ece287699124194e3de4ad"
+  },
+  {
     "file": "pilot/rules/index.html",
     "size": 7441,
     "sha": "3128234c4f6eedf4493cb6efa78fa5b869086d86",
@@ -412,6 +442,12 @@
     "size": 73312,
     "sha": "19b3a2ebee5e960b02601be5836fee45eae05c5e",
     "sha256": "d2bcc4c23c19aa96e46e046c78e229e85b1b8ade394304eeddfda2d99119d647"
+  },
+  {
+    "file": "pilot/share/repair.jpg",
+    "size": 135351,
+    "sha": "295b61ce162e27010bc85ae582c53cca84dddc62",
+    "sha256": "7878f9ac74b2d1bb43bc02a0eabc068d44ea2dd710650dc0c14fd8ed56fb80e2"
   },
   {
     "file": "pilot/share/rules.jpg",

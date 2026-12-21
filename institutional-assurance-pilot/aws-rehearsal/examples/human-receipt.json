@@ -1,0 +1,20 @@
+{
+  "fixture": "DEMO-42",
+  "notice": "N-01",
+  "approvedUSD": 850,
+  "originalLedger": "L-09",
+  "originalUSD": 580,
+  "originalStatus": "HOLD",
+  "mode": "human",
+  "prior": "OPEN",
+  "decision": "ALLOW",
+  "grant": "AUTH-16",
+  "approver": "supervisor",
+  "scope": "DEMO-42/record-repair-only",
+  "revision": "C2",
+  "permission": "CURRENT",
+  "dispute": false,
+  "receiptRef": "recipient-15",
+  "receiptUSD": 850,
+  "receiptConfirmed": true
+}

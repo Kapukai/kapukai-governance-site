@@ -7,7 +7,7 @@ The public pilot lets a visitor follow a discrepancy from a fictional notice thr
 
 ## Release boundaries
 
-Serve the contents of `public/` at the Vercel project root. All app dependencies stay under `/pilot/`. The main entry is `/pilot/index.html`. The site uses static files, including on-device PDF processing. There are no server functions. Keep the Studio owner controls, source sessions, identity data, receipts, inbox data, unpublished artifacts and server credentials outside this project. Hashes in `public.json` identify the tested release. The five guest pages use a shared set of gold K icons and separate Open Graph cards. The Vercel mirror uses its own URLs until the branded routes pass verification.
+Serve the contents of `public/` at the Vercel project root. All app dependencies stay under `/pilot/`. The main entry is `/pilot/index.html`. The site uses static files, including on-device PDF processing. There are no server functions. Keep the Studio owner controls, source sessions, identity data, receipts, inbox data, unpublished artifacts and server credentials outside this project. Hashes in `public.json` identify the tested release. The six guest pages use a shared set of gold K icons and separate Open Graph cards. The Vercel mirror uses its own URLs until the branded routes pass verification.
 
 For the branded route, run `node mirror.mjs`. This recreates the reviewed `branded/pilot/` from the same public files and changes the absolute share and canonical origins. It verifies every output against `branded.json`. The operator installs only that directory on the existing web host after verifying the site identity. No DNS or mail changes are needed. Never copy the Vercel root index to the main website. The install and backup tools are private operator materials.
 
@@ -24,3 +24,15 @@ Use Node 24 for `node --test verification/*.test.mjs` after generating the brand
 5. Recovery for a serious defect is a rollback to the last verified build. Preserve all private boundaries. Verify the visitor flow, all signed-out paths and the branded host independently before releasing publicity.
 
 Decisions, usage outcomes and funding claims must remain distinct. The public simulation is scripted. A release test measures functionality and cannot establish real-world intervention effectiveness.
+
+## Reopen a correction · December 21, 2026
+
+DEMO-42 now links to /pilot/repair/ from the landing page. The original approved amount is $850. A ledger and its dependent portal show $580 held. A receipt answers whether the person received $850. It does not show whether the ledger owner made the correction or whether the portal propagated it. Treat copied figures as one source for the amount. Keep separate readbacks to verify propagation.
+
+1. A reader can compare the same synthetic proof gates for human, simulated AI and hybrid closing suggestions. No sign-in, payment, private documents, training, cloud services or data submission occur in this exercise. Scripts recompute the checks when the reader changes the example. They cannot observe external records.
+2. The reviewer sees the owner, source, review status and prior steps in a disposable local history. Simulated withdrawal pauses work. A recommendation never supplies verification. A missing receipt reopens evidence review. Recheck authority before each change.
+3. A portal regression after three checks reopens the portal only. The optional one-shot repair restores the verified value in the fictional portal. It still needs a fresh reviewer read. Exercise roles are simulated in a single tab. This cannot demonstrate reviewer independence, actual benefit or model accuracy.
+4. A website failure is isolated from the standalone exercise. The additional AWS Step Functions definitions in aws-rehearsal are separate synthetic fixtures. They assess evidence and never execute a payment or a real correction. No AWS account is needed. Read the included limitations.
+5. Software rollback is to the last verified public build, dpl_FDCDp6fCaHdzDWXw4EAXXp7mVcsg. No personal records or external operations are part of this change.
+
+See the on-page primary study by Mesa et al. (mouse epidermis, PMID 30269903), NASA interface guidance §6.3 and NIST AI RMF Playbook Measure 2.4. The biological illustration is conceptual. These sources do not test Kapukai or a claim of human flourishing.

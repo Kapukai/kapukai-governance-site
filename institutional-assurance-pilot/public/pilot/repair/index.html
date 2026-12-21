@@ -1,0 +1,84 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="referrer" content="no-referrer"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'none'; font-src 'self'; form-action 'none'; base-uri 'none'; object-src 'none'"><title>What counts as a fix? · Kapukai Governance Lab</title>
+<meta name="description" content="Follow a fictional $850 payment through three checks. See how an outdated record can reopen a correction."><meta name="theme-color" content="#101b2a">
+<link rel="canonical" href="https://kapukai-assurance-pilot.vercel.app/pilot/repair/"><link rel="icon" href="/pilot/favicon.ico" sizes="any"><link rel="icon" type="image/png" sizes="32x32" href="/pilot/favicon-32.png"><link rel="icon" type="image/png" sizes="96x96" href="/pilot/favicon-96.png"><link rel="icon" href="/pilot/favicon.svg" type="image/svg+xml" sizes="any"><link rel="apple-touch-icon" sizes="180x180" href="/pilot/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="en_US">
+<meta property="og:site_name" content="Kapukai Governance Lab">
+<meta property="og:title" content="What counts as a fix? · Kapukai">
+<meta property="og:description" content="Follow a fictional $850 payment through three checks. See how an outdated record can reopen a correction.">
+<meta property="og:url" content="https://kapukai-assurance-pilot.vercel.app/pilot/repair/">
+<meta property="og:image" content="https://kapukai-assurance-pilot.vercel.app/pilot/share/repair.jpg">
+<meta property="og:image:secure_url" content="https://kapukai-assurance-pilot.vercel.app/pilot/share/repair.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Follow a fictional $850 payment through three checks. See how an outdated record can reopen a correction.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="What counts as a fix?">
+<meta name="twitter:description" content="Follow a fictional $850 payment through three checks. See how an outdated record can reopen a correction.">
+<meta name="twitter:image" content="https://kapukai-assurance-pilot.vercel.app/pilot/share/repair.jpg">
+<meta name="twitter:image:alt" content="Follow a fictional $850 payment through three checks. See how an outdated record can reopen a correction."><link rel="stylesheet" href="/pilot/site.css"><link rel="stylesheet" href="style.css"><script defer src="loop.js"></script><script defer src="view.js"></script></head><body>
+<a class="skip" href="#practice">Skip to the exercise</a>
+<header><div class="frame mast">
+<a class="wordmark" href="/pilot/"><img src="/pilot/favicon.svg" alt="" width="38" height="38"><span>KAPUKAI<small>GOVERNANCE LAB</small></span></a>
+<nav aria-label="Public pilot"><a href="/pilot/">Pilot home</a><a href="/pilot/evidence/">Evidence Matrix</a><a href="/pilot/rules/">Rules &amp; privacy</a></nav>
+</div></header>
+<main>
+<section class="frame spread">
+ <aside>
+  <figure><a href="signal.png" aria-label="Open full-size poster"><img src="signal.png" width="1122" height="1402" alt="Life learns. Systems should too. A wave of cells turns into a feedback circuit. When a record is corrected, what changes for the person? Human greater than label."></a>
+  <figcaption>Concept illustration · <a href="#research">Why stem cells?</a></figcaption></figure>
+  <div class="analogy"><h2>What is the signal?</h2>
+  <p>In mouse skin, when one stem cell began to specialize, a neighboring cell divided. <a href="#mesa">Read the study</a>.</p>
+  <p>Here the signal is a mismatch between records. It tells us where to look. Only evidence can tell us what changed for the person.</p></div>
+ </aside>
+ <div class="practice" id="practice">
+  <p class="label">Fictional exercise &nbsp; / &nbsp; DEMO-42</p>
+  <h1>What counts as a fix?</h1>
+  <p class="lead">The notice approved <b>$850</b>. The ledger and benefits portal showed <b>$580 on hold</b>. Follow the correction all the way to the person.</p>
+  <div id="loading"><strong>Three separate checks</strong><p>First, confirm the person received the payment. Next, check the corrected ledger. Then open the portal to see if the old hold is gone. If it returns, reopen that correction.</p><p>Open this page with JavaScript enabled for the interactive exercise.</p></div>
+  <div id="active" hidden>
+    <div id="announce" role="status" class="sr-only" aria-atomic="true"></div>
+    <section class="practice-box" aria-label="Live fictional case">
+     <div class="casehead"><span id="status"></span><button type="button" class="clear" id="reset">Start over</button></div>
+     <div class="points" aria-label="Three proof checks">
+       <div id="point0"><span>Person</span><strong>Unknown</strong><small>No receipt yet</small></div>
+       <div id="point1"><span>Ledger</span><strong>$580</strong><small>On hold</small></div>
+       <div id="point2"><span>Portal</span><strong>$580</strong><small>On hold</small></div>
+     </div>
+     <div class="step">
+       <p class="label" id="owner"></p><h2 id="question"></h2><p id="why"></p>
+       <button type="button" id="next">Check the receipt</button>
+       <button type="button" id="auto" hidden>Replay with automatic repair</button>
+       <p id="limit" class="fine" hidden>Automatic repair can refresh this one stale portal copy from the verified ledger. A separate review is still required.</p>
+     </div>
+     <p id="last"></p>
+    </section>
+    <details id="guard"><summary>Test a human, AI or hybrid mistake</summary>
+      <p>What if a reviewer recommends closing too early? Try all three sources. The proof requirements stay the same.</p>
+      <div class="group"><label for="mode">Recommendation</label><select id="mode"><option>Human</option><option>AI</option><option>Hybrid</option></select></div>
+      <p id="advice"></p>
+      <div class="options"><button type="button" id="claim">Try early closure</button><button type="button" id="permission">Revoke permission</button><button type="button" id="receipt">Remove receipt</button></div>
+      <p class="fine">Simulated recommendations only. Remove a receipt after adding one, or revoke correction permission while a task is open. Use the main button above to resume.</p>
+    </details>
+    <details id="trail"><summary>Evidence history (<span id="total">1</span>)</summary>
+     <p>Latest first. A copied amount still has one source. Each step keeps the earlier finding.</p><ul id="log"></ul>
+     <button type="button" id="export">Save fictional history · JSON</button><p class="fine">Unsigned practice record. Restarting clears this run. Downloads remain on your device.</p>
+    </details>
+  </div>
+  <p class="fine boundaries">Experimental prototype · Fixed examples only. No sensitive data, uploads, AI calls or real payments. Reloading starts over. <a href="/pilot/rules/">Pilot rules</a></p>
+ </div>
+</section>
+<div class="band" id="research"><section class="frame notes">
+ <p class="label">The research behind the analogy</p>
+ <h2>What can a living system teach us?</h2>
+ <div class="columns">
+ <article id="mesa"><h3>Notice the change</h3><p>Mesa and colleagues observed local coordination between neighboring stem cells in mouse skin. That finding inspired the illustration. “Human flourishing” describes Kapukai’s aim.</p><a href="https://pubmed.ncbi.nlm.nih.gov/30269903/" target="_blank" rel="noopener noreferrer">Mesa et al. · Cell Stem Cell, 2018 ↗</a></article>
+ <article><h3>Define the handoff</h3><p>NASA describes how to define and manage interfaces, including human ones. For each correction we ask who can change the record, what should cross the boundary and who checks it.</p><a href="https://www.nasa.gov/reference/6-3-interface-management/" target="_blank" rel="noopener noreferrer">NASA Systems Engineering Handbook §6.3 ↗</a></article>
+ <article><h3>Watch for drift</h3><p>NIST describes monitoring AI performance as conditions change. The exercise uses a stale record to illustrate repeated checks. It cannot measure the performance of a real model.</p><a href="https://airc.nist.gov/airmf-resources/playbook/measure/" target="_blank" rel="noopener noreferrer">NIST AI RMF Playbook · Measure 2.4 ↗</a></article>
+ </div>
+ <p class="qualification">Kapukai designed this fictional control loop. The extra portal and corrective steps extend DEMO-42 for practice. A matching set of records verifies only the three checks shown here. Well-being requires its own evidence.</p>
+</section></div>
+</main>
+<footer><div class="frame"><span>Kapukai Governance Lab &nbsp; · &nbsp; Human &gt; Label</span><a href="/pilot/remedies/">Explore documented remedies</a></div></footer>
+</body></html>

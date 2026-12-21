@@ -1,0 +1,719 @@
+{
+  "Comment": "Fictional DEMO-42 only. Compares an exercise snapshot with fixed evidence IDs. No tasks or external actions.",
+  "QueryLanguage": "JSONPath",
+  "StartAt": "Keep original input",
+  "States": {
+    "Keep original input": {
+      "Type": "Pass",
+      "Parameters": {
+        "sample.$": "$",
+        "rule": "KA-DEMO-42-v1",
+        "checks": []
+      },
+      "Next": "Is this the synthetic incident"
+    },
+    "Is this the synthetic incident": {
+      "Type": "Choice",
+      "Choices": [
+        {
+          "And": [
+            {
+              "Variable": "$.sample.fixture",
+              "IsPresent": true
+            },
+            {
+              "Variable": "$.sample.fixture",
+              "StringEquals": "DEMO-42"
+            },
+            {
+              "Variable": "$.sample.notice",
+              "IsPresent": true
+            },
+            {
+              "Variable": "$.sample.notice",
+              "StringEquals": "N-01"
+            },
+            {
+              "Variable": "$.sample.approvedUSD",
+              "IsPresent": true
+            },
+            {
+              "Variable": "$.sample.approvedUSD",
+              "NumericEquals": 850
+            },
+            {
+              "Variable": "$.sample.originalLedger",
+              "IsPresent": true
+            },
+            {
+              "Variable": "$.sample.originalLedger",
+              "StringEquals": "L-09"
+            },
+            {
+              "Variable": "$.sample.originalUSD",
+              "IsPresent": true
+            },
+            {
+              "Variable": "$.sample.originalUSD",
+              "NumericEquals": 580
+            },
+            {
+              "Variable": "$.sample.originalStatus",
+              "IsPresent": true
+            },
+            {
+              "Variable": "$.sample.originalStatus",
+              "StringEquals": "HOLD"
+            },
+            {
+              "Variable": "$.sample.mode",
+              "IsPresent": true
+            },
+            {
+              "Or": [
+                {
+                  "Variable": "$.sample.mode",
+                  "StringEquals": "human"
+                },
+                {
+                  "Variable": "$.sample.mode",
+                  "StringEquals": "ai"
+                },
+                {
+                  "Variable": "$.sample.mode",
+                  "StringEquals": "hybrid"
+                }
+              ]
+            },
+            {
+              "Variable": "$.sample.prior",
+              "IsPresent": true
+            },
+            {
+              "Or": [
+                {
+                  "Variable": "$.sample.prior",
+                  "StringEquals": "OPEN"
+                },
+                {
+                  "Variable": "$.sample.prior",
+                  "StringEquals": "VERIFIED"
+                }
+              ]
+            }
+          ],
+          "Next": "Check record repair authority"
+        }
+      ],
+      "Default": "Check sample"
+    },
+    "Check record repair authority": {
+      "Type": "Choice",
+      "Choices": [
+        {
+          "And": [
+            {
+              "Variable": "$.sample.permission",
+              "IsPresent": true
+            },
+            {
+              "Variable": "$.sample.permission",
+              "StringEquals": "REVOKED"
+            }
+          ],
+          "Next": "Stop on revocation"
+        },
+        {
+          "And": [
+            {
+              "Variable": "$.sample.permissionAtReview",
+              "IsPresent": true
+            },
+            {
+              "Variable": "$.sample.permissionAtReview",
+              "StringEquals": "REVOKED"
+            }
+          ],
+          "Next": "Stop on revocation"
+        },
+        {
+          "And": [
+            {
+              "Variable": "$.sample.decision",
+              "IsPresent": true
+            },
+            {
+              "Variable": "$.sample.decision",
+              "StringEquals": "REVOKED"
+            }
+          ],
+          "Next": "Stop on revocation"
+        },
+        {
+          "And": [
+            {
+              "Variable": "$.sample.dispute",
+              "IsPresent": true
+            },
+            {
+              "Variable": "$.sample.dispute",
+              "BooleanEquals": true
+            }
+          ],
+          "Next": "Resolve conflict"
+        },
+        {
+          "And": [
+            {
+              "Variable": "$.sample.decision",
+              "IsPresent": true
+            },
+            {
+              "Variable": "$.sample.decision",
+              "StringEquals": "CONFLICT"
+            }
+          ],
+          "Next": "Resolve conflict"
+        },
+        {
+          "And": [
+            {
+              "Variable": "$.sample.permission",
+              "IsPresent": true
+            },
+            {
+              "Variable": "$.sample.permission",
+              "StringEquals": "CONFLICT"
+            }
+          ],
+          "Next": "Resolve conflict"
+        },
+        {
+          "And": [
+            {
+              "Variable": "$.sample.permissionAtReview",
+              "IsPresent": true
+            },
+            {
+              "Variable": "$.sample.permissionAtReview",
+              "StringEquals": "CONFLICT"
+            }
+          ],
+          "Next": "Resolve conflict"
+        },
+        {
+          "And": [
+            {
+              "Variable": "$.sample.decision",
+              "IsPresent": true
+            },
+            {
+              "Variable": "$.sample.decision",
+              "StringEquals": "DENY"
+            }
+          ],
+          "Next": "Respect denial"
+        },
+        {
+          "And": [
+            {
+              "Variable": "$.sample.decision",
+              "IsPresent": true
+            },
+            {
+              "Variable": "$.sample.decision",
+              "StringEquals": "ALLOW"
+            },
+            {
+              "Variable": "$.sample.grant",
+              "IsPresent": true
+            },
+            {
+              "Variable": "$.sample.grant",
+              "StringEquals": "AUTH-16"
+            },
+            {
+              "Variable": "$.sample.approver",
+              "IsPresent": true
+            },
+            {
+              "Variable": "$.sample.approver",
+              "StringEquals": "supervisor"
+            },
+            {
+              "Variable": "$.sample.scope",
+              "IsPresent": true
+            },
+            {
+              "Variable": "$.sample.scope",
+              "StringEquals": "DEMO-42/record-repair-only"
+            },
+            {
+              "Variable": "$.sample.revision",
+              "IsPresent": true
+            },
+            {
+              "Variable": "$.sample.revision",
+              "StringEquals": "C2"
+            },
+            {
+              "Variable": "$.sample.permission",
+              "IsPresent": true
+            },
+            {
+              "Variable": "$.sample.permission",
+              "StringEquals": "CURRENT"
+            },
+            {
+              "Variable": "$.sample.dispute",
+              "IsPresent": true
+            },
+            {
+              "Variable": "$.sample.dispute",
+              "BooleanEquals": false
+            }
+          ],
+          "Next": "Read three sources"
+        }
+      ],
+      "Default": "Check permission"
+    },
+    "Read three sources": {
+      "Type": "Parallel",
+      "Branches": [
+        {
+          "StartAt": "Check receipt",
+          "States": {
+            "Check receipt": {
+              "Type": "Choice",
+              "Choices": [
+                {
+                  "And": [
+                    {
+                      "Variable": "$.sample.receiptRef",
+                      "IsPresent": true
+                    },
+                    {
+                      "Variable": "$.sample.receiptRef",
+                      "StringEquals": "recipient-15"
+                    },
+                    {
+                      "Variable": "$.sample.receiptUSD",
+                      "IsPresent": true
+                    },
+                    {
+                      "Variable": "$.sample.receiptUSD",
+                      "NumericEquals": 850
+                    },
+                    {
+                      "Variable": "$.sample.receiptConfirmed",
+                      "IsPresent": true
+                    },
+                    {
+                      "Variable": "$.sample.receiptConfirmed",
+                      "BooleanEquals": true
+                    }
+                  ],
+                  "Next": "receipt confirmed"
+                }
+              ],
+              "Default": "receipt unresolved"
+            },
+            "receipt confirmed": {
+              "Type": "Pass",
+              "Result": {
+                "check": "receipt",
+                "matched": true,
+                "owner": "Recipient liaison",
+                "next": "Retain the independent readback."
+              },
+              "End": true
+            },
+            "receipt unresolved": {
+              "Type": "Pass",
+              "Result": {
+                "check": "receipt",
+                "matched": false,
+                "owner": "Recipient liaison",
+                "next": "Verify independently that the person received $850. Never retry payment."
+              },
+              "End": true
+            }
+          }
+        },
+        {
+          "StartAt": "Check ledger",
+          "States": {
+            "Check ledger": {
+              "Type": "Choice",
+              "Choices": [
+                {
+                  "And": [
+                    {
+                      "Variable": "$.sample.ledgerRef",
+                      "IsPresent": true
+                    },
+                    {
+                      "Variable": "$.sample.ledgerRef",
+                      "StringEquals": "ledger-17"
+                    },
+                    {
+                      "Variable": "$.sample.ledgerRevision",
+                      "IsPresent": true
+                    },
+                    {
+                      "Variable": "$.sample.ledgerRevision",
+                      "StringEquals": "C2"
+                    },
+                    {
+                      "Variable": "$.sample.ledgerGrant",
+                      "IsPresent": true
+                    },
+                    {
+                      "Variable": "$.sample.ledgerGrant",
+                      "StringEquals": "AUTH-16"
+                    },
+                    {
+                      "Variable": "$.sample.ledgerUSD",
+                      "IsPresent": true
+                    },
+                    {
+                      "Variable": "$.sample.ledgerUSD",
+                      "NumericEquals": 850
+                    },
+                    {
+                      "Variable": "$.sample.ledgerStatus",
+                      "IsPresent": true
+                    },
+                    {
+                      "Variable": "$.sample.ledgerStatus",
+                      "StringEquals": "PAID"
+                    }
+                  ],
+                  "Next": "ledger confirmed"
+                }
+              ],
+              "Default": "ledger unresolved"
+            },
+            "ledger confirmed": {
+              "Type": "Pass",
+              "Result": {
+                "check": "ledger",
+                "matched": true,
+                "owner": "Ledger custodian",
+                "next": "Retain the independent readback."
+              },
+              "End": true
+            },
+            "ledger unresolved": {
+              "Type": "Pass",
+              "Result": {
+                "check": "ledger",
+                "matched": false,
+                "owner": "Ledger custodian",
+                "next": "Reconcile the approved notice against a fresh C2 ledger readback under AUTH-16."
+              },
+              "End": true
+            }
+          }
+        },
+        {
+          "StartAt": "Check portal",
+          "States": {
+            "Check portal": {
+              "Type": "Choice",
+              "Choices": [
+                {
+                  "And": [
+                    {
+                      "Variable": "$.sample.portalRef",
+                      "IsPresent": true
+                    },
+                    {
+                      "Variable": "$.sample.portalRef",
+                      "StringEquals": "portal-18"
+                    },
+                    {
+                      "Variable": "$.sample.portalRevision",
+                      "IsPresent": true
+                    },
+                    {
+                      "Variable": "$.sample.portalRevision",
+                      "StringEquals": "C2"
+                    },
+                    {
+                      "Variable": "$.sample.portalSource",
+                      "IsPresent": true
+                    },
+                    {
+                      "Variable": "$.sample.portalSource",
+                      "StringEquals": "ledger-17"
+                    },
+                    {
+                      "Variable": "$.sample.portalUSD",
+                      "IsPresent": true
+                    },
+                    {
+                      "Variable": "$.sample.portalUSD",
+                      "NumericEquals": 850
+                    },
+                    {
+                      "Variable": "$.sample.portalStatus",
+                      "IsPresent": true
+                    },
+                    {
+                      "Variable": "$.sample.portalStatus",
+                      "StringEquals": "PAID"
+                    }
+                  ],
+                  "Next": "portal confirmed"
+                }
+              ],
+              "Default": "portal unresolved"
+            },
+            "portal confirmed": {
+              "Type": "Pass",
+              "Result": {
+                "check": "portal",
+                "matched": true,
+                "owner": "Benefits portal custodian",
+                "next": "Retain the independent readback."
+              },
+              "End": true
+            },
+            "portal unresolved": {
+              "Type": "Pass",
+              "Result": {
+                "check": "portal",
+                "matched": false,
+                "owner": "Benefits portal custodian",
+                "next": "Reconcile the portal against the corrected ledger. Request the portal's own C2 readback."
+              },
+              "End": true
+            }
+          }
+        }
+      ],
+      "ResultPath": "$.checks",
+      "Next": "Does the evidence agree"
+    },
+    "Does the evidence agree": {
+      "Type": "Choice",
+      "Choices": [
+        {
+          "And": [
+            {
+              "Variable": "$.checks[0].matched",
+              "BooleanEquals": true
+            },
+            {
+              "Variable": "$.checks[1].matched",
+              "BooleanEquals": true
+            },
+            {
+              "Variable": "$.checks[2].matched",
+              "BooleanEquals": true
+            }
+          ],
+          "Next": "Check independent review"
+        },
+        {
+          "And": [
+            {
+              "Variable": "$.sample.prior",
+              "IsPresent": true
+            },
+            {
+              "Variable": "$.sample.prior",
+              "StringEquals": "VERIFIED"
+            }
+          ],
+          "Next": "Reopen after drift"
+        },
+        {
+          "Variable": "$.checks[0].matched",
+          "BooleanEquals": false,
+          "Next": "Verify receipt"
+        },
+        {
+          "Variable": "$.checks[1].matched",
+          "BooleanEquals": false,
+          "Next": "Verify ledger"
+        }
+      ],
+      "Default": "Verify portal"
+    },
+    "Check independent review": {
+      "Type": "Choice",
+      "Choices": [
+        {
+          "And": [
+            {
+              "Variable": "$.sample.verifier",
+              "IsPresent": true
+            },
+            {
+              "Variable": "$.sample.verifier",
+              "StringEquals": "independent-reviewer"
+            },
+            {
+              "Variable": "$.sample.auditRef",
+              "IsPresent": true
+            },
+            {
+              "Variable": "$.sample.auditRef",
+              "StringEquals": "review-19"
+            },
+            {
+              "Variable": "$.sample.auditRevision",
+              "IsPresent": true
+            },
+            {
+              "Variable": "$.sample.auditRevision",
+              "StringEquals": "C2"
+            },
+            {
+              "Variable": "$.sample.permissionAtReview",
+              "IsPresent": true
+            },
+            {
+              "Variable": "$.sample.permissionAtReview",
+              "StringEquals": "CURRENT"
+            },
+            {
+              "Variable": "$.sample.auditPassed",
+              "IsPresent": true
+            },
+            {
+              "Variable": "$.sample.auditPassed",
+              "BooleanEquals": true
+            }
+          ],
+          "Next": "Demo evidence complete"
+        }
+      ],
+      "Default": "Await verification"
+    },
+    "Check sample": {
+      "Type": "Pass",
+      "Result": {
+        "status": "HOLD",
+        "owner": "Exercise facilitator",
+        "next": "Restore the original fictional notice, hold, review mode and prior state.",
+        "executed": false
+      },
+      "ResultPath": "$.assessment",
+      "End": true
+    },
+    "Stop on revocation": {
+      "Type": "Pass",
+      "Result": {
+        "status": "REVOKED",
+        "owner": "Authorizing supervisor",
+        "next": "Stop. Preserve the original decision and re-evaluate permission.",
+        "executed": false
+      },
+      "ResultPath": "$.assessment",
+      "End": true
+    },
+    "Respect denial": {
+      "Type": "Pass",
+      "Result": {
+        "status": "DENY",
+        "owner": "Authorizing supervisor",
+        "next": "Retain the denial and the route to request independent review.",
+        "executed": false
+      },
+      "ResultPath": "$.assessment",
+      "End": true
+    },
+    "Resolve conflict": {
+      "Type": "Pass",
+      "Result": {
+        "status": "CONFLICT",
+        "owner": "Independent reviewer",
+        "next": "Compare source records and resolve the dispute before reassessing.",
+        "executed": false
+      },
+      "ResultPath": "$.assessment",
+      "End": true
+    },
+    "Check permission": {
+      "Type": "Pass",
+      "Result": {
+        "status": "HOLD",
+        "owner": "Authorizing supervisor",
+        "next": "Recheck the decision, dispute status, scope and current permission for C2.",
+        "executed": false
+      },
+      "ResultPath": "$.assessment",
+      "End": true
+    },
+    "Verify receipt": {
+      "Type": "Pass",
+      "Result": {
+        "status": "HOLD",
+        "owner": "Recipient liaison",
+        "next": "Obtain independent proof of receipt. Keep all outstanding checks visible.",
+        "executed": false
+      },
+      "ResultPath": "$.assessment",
+      "End": true
+    },
+    "Verify ledger": {
+      "Type": "Pass",
+      "Result": {
+        "status": "HOLD",
+        "owner": "Ledger custodian",
+        "next": "Review the original discrepancy and obtain the current ledger readback.",
+        "executed": false
+      },
+      "ResultPath": "$.assessment",
+      "End": true
+    },
+    "Verify portal": {
+      "Type": "Pass",
+      "Result": {
+        "status": "HOLD",
+        "owner": "Benefits portal custodian",
+        "next": "Verify the downstream system used the corrected ledger and released the hold.",
+        "executed": false
+      },
+      "ResultPath": "$.assessment",
+      "End": true
+    },
+    "Reopen after drift": {
+      "Type": "Pass",
+      "Result": {
+        "status": "REOPEN",
+        "owner": "Independent reviewer",
+        "next": "Retain the earlier result and review each unmatched source with its named owner. Do not replay an action.",
+        "executed": false
+      },
+      "ResultPath": "$.assessment",
+      "End": true
+    },
+    "Await verification": {
+      "Type": "Pass",
+      "Result": {
+        "status": "HOLD",
+        "owner": "Independent reviewer",
+        "next": "Confirm authority at review and the separate audit of both readbacks and the receipt.",
+        "executed": false
+      },
+      "ResultPath": "$.assessment",
+      "End": true
+    },
+    "Demo evidence complete": {
+      "Type": "Pass",
+      "Result": {
+        "status": "DEMO_VERIFIED",
+        "owner": "Exercise facilitator",
+        "next": "All three fictional checks and the simulated review agree. Retain the history for a new comparison.",
+        "executed": false
+      },
+      "ResultPath": "$.assessment",
+      "End": true
+    }
+  }
+}

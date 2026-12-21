@@ -4,7 +4,7 @@ import fs from 'node:fs'
 import {createHash} from 'node:crypto'
 import {join} from 'node:path'
 const read=p=>fs.readFileSync(p,'utf8')
-const names=['','evidence/','rules/','remedies/','correspondence/']
+const names=['','evidence/','rules/','remedies/','correspondence/','repair/']
 const root='public'
 for (const prefix of [root,...(fs.existsSync('branded/pilot/index.html')?['branded']:[])]){
  const base=prefix==='public'?'https://kapukai-assurance-pilot.vercel.app':'https://kapukai.org'

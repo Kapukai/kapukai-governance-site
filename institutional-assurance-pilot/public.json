@@ -13,9 +13,9 @@
   },
   {
     "file": "index.html",
-    "size": 8051,
-    "sha": "7037136a7cf3bfb9c4ceb1f4998a2c7fd87a988d",
-    "sha256": "de72e56c3ff8fc1ec8bd64c4d9f89cec7812391546d01d10b79792eb6f6eb060"
+    "size": 8253,
+    "sha": "06b8fa26dbd2f24ef8a8baec272549c390c42883",
+    "sha256": "c08f1c7aa9b87925bdee6f7744ec6385cae58a1dfd1fba25a5b43ec3dc52ed1c"
   },
   {
     "file": "pilot/apple-touch-icon.png",
@@ -361,9 +361,9 @@
   },
   {
     "file": "pilot/index.html",
-    "size": 8051,
-    "sha": "7037136a7cf3bfb9c4ceb1f4998a2c7fd87a988d",
-    "sha256": "de72e56c3ff8fc1ec8bd64c4d9f89cec7812391546d01d10b79792eb6f6eb060"
+    "size": 8253,
+    "sha": "06b8fa26dbd2f24ef8a8baec272549c390c42883",
+    "sha256": "c08f1c7aa9b87925bdee6f7744ec6385cae58a1dfd1fba25a5b43ec3dc52ed1c"
   },
   {
     "file": "pilot/pools/density.js",
@@ -402,6 +402,36 @@
     "sha256": "5f5d8394a01518d3cd2d521c7bee386fd4072c0ffdfe08118cdb32960a29d129"
   },
   {
+    "file": "pilot/repair/index.html",
+    "size": 8933,
+    "sha": "8a4171bd032362868797624415c30c20a96e5120",
+    "sha256": "3505a524741eeaf62f31a9198b13f772f16044207c0df156a7f97974dfae4ba9"
+  },
+  {
+    "file": "pilot/repair/loop.js",
+    "size": 5677,
+    "sha": "f4bd02f189800166fecce7eaf7b9f5bdece9ef50",
+    "sha256": "8d77ae6e1595cfa208dd238bcccc419260fece72ce6a6d2561501e2b2a2aae2e"
+  },
+  {
+    "file": "pilot/repair/signal.png",
+    "size": 1857812,
+    "sha": "9dbd3b40046e329c79af0c3b42bcfb2d9148d930",
+    "sha256": "ec5d0d959fb77acf491a54ae09798dc18a2ca5538ba0a9aa2c83e4e14ad7a72a"
+  },
+  {
+    "file": "pilot/repair/style.css",
+    "size": 3953,
+    "sha": "6b87f3d9a116fcac8cc331f860198bd0c91581c0",
+    "sha256": "7d018c84537112da3518afea6141b877d9fd95ba288371b222c884a7f8c88baa"
+  },
+  {
+    "file": "pilot/repair/view.js",
+    "size": 4952,
+    "sha": "36e8805cb166612b1bc67f15075750c2e2c807e5",
+    "sha256": "dee177c23113828ad2f910423c5e54d805fafcd362ece287699124194e3de4ad"
+  },
+  {
     "file": "pilot/rules/index.html",
     "size": 7556,
     "sha": "3017dfeb5501030839a0c6ea383956fa3ced1621",
@@ -430,6 +460,12 @@
     "size": 73312,
     "sha": "19b3a2ebee5e960b02601be5836fee45eae05c5e",
     "sha256": "d2bcc4c23c19aa96e46e046c78e229e85b1b8ade394304eeddfda2d99119d647"
+  },
+  {
+    "file": "pilot/share/repair.jpg",
+    "size": 135351,
+    "sha": "295b61ce162e27010bc85ae582c53cca84dddc62",
+    "sha256": "7878f9ac74b2d1bb43bc02a0eabc068d44ea2dd710650dc0c14fd8ed56fb80e2"
   },
   {
     "file": "pilot/share/rules.jpg",
