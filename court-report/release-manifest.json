@@ -4,23 +4,12 @@
   "owner": "Kapukai Governance Lab",
   "module": "court-report",
   "git_repository": "Kapukai/kapukai-governance-site",
-  "source_commit": "079797dc87e516804aa437fd2c951041f79fb56b",
-  "git_branch": "release/court-report-fy2026-v18",
-  "vercel_deployment": "dpl_6umRsAtRYvkDmGD4Z1UEBgLpuvMA",
+  "base_commit": "2c2f99868012171abfe674fbc0e5f6d8540ffb8e",
+  "base_branch": "release/court-report-fy2026-v18",
   "vercel_project_id": "prj_PFltt9XgxdOgnyb4VHpAO2xqkYKJ",
   "vercel_url": "https://kapukai-court-report.vercel.app/court-report/",
   "canonical_url": "https://kapukai.org/court-report/",
-  "checked_utc": "2026-12-20T21:44:55Z",
-  "release_state": "Branded public viewer and brief live. Both verified in Chrome.",
-  "canonical_preflight": "Initial nginx HTTP 404 before publication. Resolved in the subsequent public browser check.",
-  "checks": {
-    "source_tests": 20,
-    "public_viewer_tests": 6,
-    "offline_installer_tests": 19,
-    "vercel_hash_matches": 27,
-    "vercel_http_content_checks": 16,
-    "browser": "Both routes loaded. Music state, advancing theme timer, next theme, scene navigation, source panel, brief rotation and restart checked. No Zoom participant listening test."
-  },
+  "release_state": "Gold K and FY 2026 social preview candidate. Pending Vercel and branded-host verification. The existing data edition is unchanged.",
   "files": {
     "channel/ambient-handpan.flac": "86e286a60cc8a3b2f0cd266f2178899c48c67bb5529396ed71434f4bcc176d41",
     "channel/ambient.js": "c1cc6740f18ce1565d0ed2271cd79e6c506426796b87da3221d075ffe54452e1",
@@ -28,12 +17,13 @@
     "channel/changes.js": "ee50352834c4ee71581ac732a10e452ed869b7fdad8a847d88ed7bc5d5533895",
     "channel/civic-voices.flac": "c7a62efea619064c172434ba38dc5c3f65e6ef626f16cfbc439ba8124c1f0b36",
     "channel/conductor.js": "879f448bee8d8bc481e130cd1f41cba25ab141acf1cf53c3db3b09a43d14ff42",
+    "channel/court-report-fy2026.jpg": "3cfd459587d2a46f47bc2b7a184a4ff14dee8c5b6c39827ac5d6a3f478d27ec9",
     "channel/current.json": "879fd57bfee7230eb3fe876e150cb699c695c95d7118ea946468b8ecdaf5dee6",
     "channel/feed.js": "c40ef31f7910c93f8a718524ef6c5e4c93795b6cd299fdeb981921d272d7ccb7",
     "channel/guard.js": "0eb795b7b09b79ffb9d040bce00e0e4e6383b100e73fcd28dfb1cc69ff2a7503",
     "channel/judicial-business.png": "0b52008cee45294a0cc5cf56550e77a360515b97e837f6b6190a60e59fd6274e",
     "channel/kapukai-theme.flac": "4394fab33d02b8859fbf278cdefdf9ad990335b09ee8be7181329dade9b7277a",
-    "channel/mark.svg": "e6b65ac8aaaa75fe183a20a914e4a838ee96613f7247df52874d348c19d8ee60",
+    "channel/mark.svg": "466bcabbf249203564b4896840804e637616c9fac6e54056dadb657446848aa5",
     "channel/player.css": "99a43ae7308a32add90fda20d28dd334f60e85cad793ae60fdef5de4e3c13d8b",
     "channel/player.js": "8434cf8b94bffeb2f65e92e3883966eed6afc520e5d409451d8108c5aa01ab3f",
     "channel/screen.css": "cdac495f4b750b9ecd9b833ae5d569734147fc643f75f2db315a0adbd146d6d9",
@@ -48,15 +38,6 @@
     "fonts/lora-OFL.txt": "1d9a970809ac804b582a6ce7f0ebc4e7fefcbfd7ff6299cad35ee656a21be716",
     "fonts/manrope-OFL.txt": "58172e0c0fac2cda8a37b348164bb55e44b0e69051e557e92b1d3f6910141f7b",
     "fonts/sourcesans3-OFL.txt": "56af9b9c6715597e458284a474dc118a50a4150e9d547c70f7b4a33c3e6a9328",
-    "index.html": "6c43402bc403997ebeb2ef6036b3a8411dceea33720f935b46b4949a890973dd"
-  },
-  "canonical_verification": {
-    "checked_utc": "2026-12-20T21:50:05Z",
-    "edition": "v18",
-    "dataset_sha256_prefix": "035c0ce0c4",
-    "full_url": "https://kapukai.org/court-report/",
-    "brief_url": "https://kapukai.org/court-report/?brief=1",
-    "result": "The branded URLs opened without a login prompt. The 60-scene viewer rendered the map and completed its edition check. Music enabled and First Light advanced to 00:05. Next slide and official source links worked. The 8-scene brief enabled music and advanced automatically to scene 2. The return link reopened the full viewer.",
-    "limits": "No installer log or separate host filesystem comparison was obtained here. This records the public browser checks. No Zoom participant audio test."
+    "index.html": "5b9f056a255b5f88d4ea3b37432a43d4fe4dae31d32cc4ce99c6e25ee8f4af6b"
   }
 }

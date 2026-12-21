@@ -21,7 +21,7 @@ SOURCE = r'https://[a-z0-9][a-z0-9-]{0,62}\.vercel\.app/court-report/'
 MAX_FILE = 32 * 1024 * 1024
 MAX_TOTAL = 100 * 1024 * 1024
 MIME = {'.js': ('text/javascript', 'application/javascript', 'application/x-javascript'),
-        '.css': ('text/css',), '.html': ('text/html',)}
+        '.css': ('text/css',), '.html': ('text/html',), '.jpg': ('image/jpeg',)}
 
 
 def check(ok, reason):
@@ -49,7 +49,7 @@ def validate(manifest):
     files = manifest.get('files')
     check(isinstance(files, dict) and 1 <= len(files) <= 180, 'Invalid file count.')
     for name, digest in files.items():
-        check(name == 'index.html' or re.fullmatch(
+        check(name in {'index.html', 'channel/court-report-fy2026.jpg'} or re.fullmatch(
             r'(?:channel|fonts)/[A-Za-z0-9][A-Za-z0-9_.-]*\.(?:js|css|json|flac|ttf|woff2?|png|svg|txt|mp3|mp4)', name),
             'Unapproved file path: ' + str(name))
         check(re.fullmatch(r'[0-9a-f]{64}', digest), 'Invalid hash for ' + name)

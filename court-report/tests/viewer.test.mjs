@@ -23,7 +23,7 @@ const get=(reject='')=>async (u,o)=>{
 const view=u=>import(new URL('../public'+u,import.meta.url));
 const load=async (bad='')=>stage(null,null,get(bad),view);
 test('Only approved aggregate report and public assets are served',async()=>{
- assert.equal(paths.length,27);
+ assert.equal(paths.length,28);
  for(const name of paths){
    assert.match(name,/^(index\.html|channel\/[a-z0-9.-]+|fonts\/[A-Za-z0-9.-]+)$/);
    if(!/\.(html|js|css|json)$/.test(name))continue;
@@ -69,4 +69,29 @@ test('Unavailable audio output leaves every visual ready',async()=>{
  await audio.toggle();
  assert.equal(audio.playing,false);assert.equal(modes.at(-1),'off');assert.match(messages.at(-1),/charts will continue/);
  assert.equal(ambientProgram(edition.data,edition.stories).length,60);
+});
+
+test('The preview, Join link, gold K and public files match the release',()=>{
+ const html=file('index.html').toString();
+ const icon=file('channel/mark.svg').toString();
+ const card='channel/court-report-fy2026.jpg';
+ const url='https://kapukai.org/court-report/'+card;
+ for(const tag of ['og:image','twitter:image']){
+   assert.ok(html.includes(tag+'" content="'+url+'"'));
+   assert.ok(html.includes(tag+':alt" content="The Court Report'));
+ }
+ assert.ok(html.includes('name="twitter:card" content="summary_large_image"'));
+ assert.ok(html.includes('href="https://kapukai.org/join/"'));
+ assert.ok(html.includes('href="/court-report/channel/mark.svg?v=k1"'));
+ assert.ok(icon.includes('aria-label="Kapukai K"'));
+ const mark=icon.match(/<path fill="#f1ca86" d="[^"]+"\/>/)[0];
+ assert.ok(html.includes(mark));
+ const jpg=file(card);
+ assert.equal(jpg.readUInt16BE(0),0xffd8);
+ const frame=jpg.indexOf(Buffer.from([0xff,0xc0]));
+ assert.ok(frame>0);
+ assert.deepEqual([jpg.readUInt16BE(frame+7),jpg.readUInt16BE(frame+5)],[1200,630]);
+ const {files}=JSON.parse(read(new URL('../release-manifest.json',import.meta.url)));
+ assert.deepEqual(Object.keys(files).sort(),[...paths].sort());
+ for (const name of paths) assert.equal(digest(file(name)),files[name],name);
 });

@@ -10,7 +10,11 @@ Open the route for a 60-scene, 30-minute loop or append `?brief=1` for the eight
 
 This is the public selection of edition 18. Data, artwork and the music bank are local to the release. The score and its synthesized instrument tones were created with AI assistance for Kapukai. Common Ground has eight half-hour themes with six arrangements. Still Waters is the alternate two-minute loop. The Morning Record accompanies the brief. No third-party song recordings, sample packs or music services were used. This provenance does not guarantee exclusivity or acceptance by any platform. Typefaces retain their OFL notices. Map boundaries use U.S. Census data via U.S. Atlas 3.0.1.
 
-Only the 27 files under `public/court-report/` are served. No operator interface, research rotation, user records, external analytics or credentials are required. The page is publicly accessible and asks search engines to leave it unindexed. Vercel serves the review address. The separate nginx installation owns the branded route. No AWS deployment, email, database, DNS or webserver configuration changes are required.
+Only the 28 files under `public/court-report/` are served. No operator interface, research rotation, user records, external analytics or credentials are required. The page is publicly accessible and asks search engines to leave it unindexed. Vercel serves the review address. The separate nginx installation owns the branded route. No AWS deployment, email, database, DNS or webserver configuration changes are required.
+
+## FY 2026 social preview
+
+The gold K appears in the viewer header and favicon. The 1200 × 630 JPEG in `channel/court-report-fy2026.jpg` is an AI-assisted editorial illustration, and the Sources panel links to Join. Data edition 18 and all playback files are unchanged. This candidate needs separate preview and branded-host verification. Prior deployment receipts belong to the base commit recorded in the manifest. The initial installer intentionally preserves any different existing site.
 
 ## Verification
 
