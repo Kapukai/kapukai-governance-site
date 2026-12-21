@@ -1,16 +1,19 @@
 {
-  "release": "Institutional Assurance Pilot 0.1",
-  "source": "c32f663d5d14f789df45407a4c263d359122cd5b",
+  "release": "Institutional Assurance Pilot 0.2",
+  "source": "76b59f2849642d6d07b20c5e90cf99081ebb0f35",
   "vercel": {
     "origin": "https://kapukai-assurance-pilot.vercel.app",
-    "deployment": "dpl_FDCDp6fCaHdzDWXw4EAXXp7mVcsg",
+    "deployment": "dpl_4ANU91WfC6hnGWvoUCDVrrZUFUCW",
     "alias": "https://kapukai-assurance-pilot.vercel.app/pilot/",
     "status": "READY",
     "target": "production",
-    "ready": "2026-12-21T10:16:17.601Z",
-    "signedOutFilesMatched": 75,
+    "ready": "2026-12-21T11:10:45.456Z",
+    "signedOutFilesMatched": 81,
     "manifest": "public.json",
-    "verification": "verify-public.json"
+    "verification": "verify-public.json",
+    "publicExercise": "https://kapukai-assurance-pilot.vercel.app/pilot/repair/",
+    "verificationUTC": "2026-12-21T11:11:35.270084+00:00",
+    "browser": "Anonymous live walkthrough. 0/3 to 3/3. Automatic stale-copy repair reopened 2/3. Reviewer restored 3/3. Reset confirmed."
   },
   "branded": {
     "origin": "https://kapukai.org",
@@ -19,14 +22,29 @@
       "/pilot/evidence/",
       "/pilot/remedies/",
       "/pilot/correspondence/",
-      "/pilot/rules/"
+      "/pilot/rules/",
+      "/pilot/repair/"
     ],
     "operator": "Existing Kapukai web host administrator",
     "status": "Pending authenticated installation. Website links and social distribution are held until the branded routes are verified.",
     "verifiedInstalledFiles": null,
-    "expectedFiles": 72,
+    "expectedFiles": 78,
     "manifest": "branded.json",
-    "publication": "Install the standalone pilot directory only after verifying the current home and staging the checked mirror. HTTPS check all 72 files, including CTA, dependencies, thumbnail and favicon. Roll back only matching bytes."
+    "publication": "Install the standalone pilot directory only after verifying the current home and staging the checked mirror. HTTPS check all 78 files, including CTA, dependencies, thumbnail and favicon. Roll back only matching bytes.",
+    "lastCheck": [
+      "404 https://kapukai.org/pilot/",
+      "404 https://kapukai.org/pilot/repair/",
+      "2026-12-21T11:11:02+00:00"
+    ],
+    "affected": [
+      "/pilot/",
+      "/pilot/repair/",
+      "/pilot/repair/loop.js",
+      "/pilot/repair/signal.png",
+      "/pilot/repair/style.css",
+      "/pilot/repair/view.js",
+      "/pilot/share/repair.jpg"
+    ]
   },
   "studio": {
     "version": 27,
@@ -38,12 +56,16 @@
     "ownerOnly": [
       "/authority/rounds/index.html"
     ],
-    "signedOut": "Three public routes and the owner-only denial independently checked."
+    "signedOut": "Three public routes and the owner-only denial independently checked.",
+    "changedInRelease": false
   },
   "testing": {
-    "releaseChecks": 51,
-    "studioChecks": 258,
+    "releaseChecks": 60,
+    "browserLocal": "1300px, 375px, offline 1140px and 320px. Fixed fictional replay including hold, separate checks and local export.",
+    "awsOfflineChecks": 10,
+    "awsDeployed": false,
     "installerOffline": 20
   },
-  "at": "2026-12-21T10:22:05.709Z"
+  "at": "2026-12-21T11:12:21.086Z",
+  "previousReleaseCommit": "cd9d6c4502bc850c70690fb81a54522c8448aaf3"
 }

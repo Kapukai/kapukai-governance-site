@@ -1,8 +1,8 @@
 {
   "host": "https://kapukai-assurance-pilot.vercel.app",
-  "checked": "2026-12-21T10:17:35.769358+00:00",
-  "verified": 75,
-  "total": 75,
+  "checked": "2026-12-21T11:11:35.270084+00:00",
+  "verified": 81,
+  "total": 81,
   "data": [
     {
       "path": "apple-touch-icon.png",
@@ -22,8 +22,8 @@
       "path": "index.html",
       "match": true,
       "code": "200 text/html; charset=utf-8",
-      "size": 8051,
-      "digest": "de72e56c3ff8fc1ec8bd64c4d9f89cec7812391546d01d10b79792eb6f6eb060"
+      "size": 8253,
+      "digest": "c08f1c7aa9b87925bdee6f7744ec6385cae58a1dfd1fba25a5b43ec3dc52ed1c"
     },
     {
       "path": "pilot/apple-touch-icon.png",
@@ -428,8 +428,8 @@
       "path": "pilot/index.html",
       "match": true,
       "code": "200 text/html; charset=utf-8",
-      "size": 8051,
-      "digest": "de72e56c3ff8fc1ec8bd64c4d9f89cec7812391546d01d10b79792eb6f6eb060"
+      "size": 8253,
+      "digest": "c08f1c7aa9b87925bdee6f7744ec6385cae58a1dfd1fba25a5b43ec3dc52ed1c"
     },
     {
       "path": "pilot/pools/density.js",
@@ -474,6 +474,41 @@
       "digest": "5f5d8394a01518d3cd2d521c7bee386fd4072c0ffdfe08118cdb32960a29d129"
     },
     {
+      "path": "pilot/repair/index.html",
+      "match": true,
+      "code": "200 text/html; charset=utf-8",
+      "size": 8933,
+      "digest": "3505a524741eeaf62f31a9198b13f772f16044207c0df156a7f97974dfae4ba9"
+    },
+    {
+      "path": "pilot/repair/loop.js",
+      "match": true,
+      "code": "200 application/javascript; charset=utf-8",
+      "size": 5677,
+      "digest": "8d77ae6e1595cfa208dd238bcccc419260fece72ce6a6d2561501e2b2a2aae2e"
+    },
+    {
+      "path": "pilot/repair/signal.png",
+      "match": true,
+      "code": "200 image/png",
+      "size": 1857812,
+      "digest": "ec5d0d959fb77acf491a54ae09798dc18a2ca5538ba0a9aa2c83e4e14ad7a72a"
+    },
+    {
+      "path": "pilot/repair/style.css",
+      "match": true,
+      "code": "200 text/css; charset=utf-8",
+      "size": 3953,
+      "digest": "7d018c84537112da3518afea6141b877d9fd95ba288371b222c884a7f8c88baa"
+    },
+    {
+      "path": "pilot/repair/view.js",
+      "match": true,
+      "code": "200 application/javascript; charset=utf-8",
+      "size": 4952,
+      "digest": "dee177c23113828ad2f910423c5e54d805fafcd362ece287699124194e3de4ad"
+    },
+    {
       "path": "pilot/rules/index.html",
       "match": true,
       "code": "200 text/html; charset=utf-8",
@@ -507,6 +542,13 @@
       "code": "200 image/jpeg",
       "size": 73312,
       "digest": "d2bcc4c23c19aa96e46e046c78e229e85b1b8ade394304eeddfda2d99119d647"
+    },
+    {
+      "path": "pilot/share/repair.jpg",
+      "match": true,
+      "code": "200 image/jpeg",
+      "size": 135351,
+      "digest": "7878f9ac74b2d1bb43bc02a0eabc068d44ea2dd710650dc0c14fd8ed56fb80e2"
     },
     {
       "path": "pilot/share/rules.jpg",
