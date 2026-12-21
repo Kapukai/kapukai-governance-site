@@ -1,0 +1,1096 @@
+[
+ {
+  "code": "AL",
+  "name": "Alabama",
+  "chamber": "Alabama Legislature",
+  "legislature": "https://alison.legislature.state.al.us/",
+  "constitution": "https://50constitutions.org/al/constitution",
+  "provision": "Art. IV, § 44",
+  "guide": "https://guides.loc.gov/law-us-alabama/legislative",
+  "chambers": [
+   "Senate",
+   "House of Representatives"
+  ],
+  "note": "The University of Wisconsin provides a searchable reference. Confirm the 2022 recompilation and subsequent amendments in the state text.",
+  "offices": [
+   [
+    "Senators",
+    "https://alaleg.gov/senate/leaders-and-members/members"
+   ],
+   [
+    "Representatives",
+    "https://alaleg.gov/house/leaders-and-members/members-list"
+   ]
+  ]
+ },
+ {
+  "code": "AK",
+  "name": "Alaska",
+  "chamber": "Alaska State Legislature",
+  "legislature": "https://akleg.gov/",
+  "constitution": "https://akleg.gov/docs/pdf/Alaska_Constitution.pdf",
+  "provision": "Art. II, § 1",
+  "guide": "https://guides.loc.gov/law-us-alaska/legislative",
+  "chambers": [
+   "Senate",
+   "House of Representatives"
+  ],
+  "note": "Legislature PDF. Check for amendments after the edition date.",
+  "offices": [
+   [
+    "Both chambers",
+    "https://akleg.gov/docs/akleg-legislators-by-district.php"
+   ]
+  ]
+ },
+ {
+  "code": "AZ",
+  "name": "Arizona",
+  "chamber": "Arizona State Legislature",
+  "legislature": "https://www.azleg.gov/",
+  "constitution": "https://www.azleg.gov/constitution/",
+  "provision": "Art. IV, pt. 1, § 1",
+  "guide": "https://guides.loc.gov/law-us-arizona/legislative",
+  "chambers": [
+   "Senate",
+   "House of Representatives"
+  ],
+  "note": "Article IV reserves initiative and referendum powers to the people.",
+  "offices": [
+   [
+    "Both chambers",
+    "https://www.azleg.gov/MemberRoster/"
+   ]
+  ]
+ },
+ {
+  "code": "AR",
+  "name": "Arkansas",
+  "chamber": "Arkansas General Assembly",
+  "legislature": "https://www.arkleg.state.ar.us/",
+  "constitution": "https://www.arkleg.state.ar.us/ArkansasLaw",
+  "provision": "Art. V, § 1",
+  "guide": "https://guides.loc.gov/law-us-arkansas/legislative",
+  "chambers": [
+   "Senate",
+   "House of Representatives"
+  ],
+  "note": "The legislature links to the code and constitution through a confirmation screen. Check the initiative and referendum provisions.",
+  "offices": [
+   [
+    "Senators",
+    "https://www.arkleg.state.ar.us/Legislators/List?ddChamber=S"
+   ],
+   [
+    "Representatives",
+    "https://www.arkleg.state.ar.us/Legislators/List?ddChamber=H"
+   ]
+  ]
+ },
+ {
+  "code": "CA",
+  "name": "California",
+  "chamber": "California State Legislature",
+  "legislature": "https://leginfo.legislature.ca.gov/",
+  "constitution": "https://www.senate.ca.gov/system/files/2026-04/2025-26_california_and_us_constitution.pdf",
+  "provision": "Art. IV, § 1",
+  "guide": "https://guides.loc.gov/law-us-california/legislative",
+  "chambers": [
+   "Senate",
+   "Assembly"
+  ],
+  "note": "State Senate PDF, 2025–26 edition. The legislature shares lawmaking with voters through initiative and referendum.",
+  "offices": [
+   [
+    "Senators",
+    "https://www.senate.ca.gov/senators"
+   ],
+   [
+    "Assembly",
+    "https://www.assembly.ca.gov/assemblymembers"
+   ]
+  ]
+ },
+ {
+  "code": "CO",
+  "name": "Colorado",
+  "chamber": "Colorado General Assembly",
+  "legislature": "https://leg.colorado.gov/",
+  "constitution": "https://leg.colorado.gov/laws/colorado-constitution",
+  "provision": "Art. V, § 1",
+  "guide": "https://guides.loc.gov/law-us-colorado/legislative",
+  "chambers": [
+   "Senate",
+   "House of Representatives"
+  ],
+  "note": "Check the lawmaking powers reserved to voters under Article V.",
+  "offices": [
+   [
+    "Both chambers",
+    "https://leg.colorado.gov/legislators"
+   ]
+  ]
+ },
+ {
+  "code": "CT",
+  "name": "Connecticut",
+  "chamber": "Connecticut General Assembly",
+  "legislature": "https://www.cga.ct.gov/",
+  "constitution": "https://portal.ct.gov/SOTS/Register-Manual/Section-I/Constitution-of-the-State-of-Connecticut",
+  "provision": "Art. III, § 1",
+  "guide": "https://guides.loc.gov/law-us-connecticut/legislative",
+  "chambers": [
+   "Senate",
+   "House of Representatives"
+  ],
+  "note": "Check the edition, amendments and effective date for the decision under review.",
+  "offices": [
+   [
+    "Find legislators",
+    "https://www.cga.ct.gov/hco/mem-find.asp"
+   ]
+  ]
+ },
+ {
+  "code": "DE",
+  "name": "Delaware",
+  "chamber": "Delaware General Assembly",
+  "legislature": "https://legis.delaware.gov/",
+  "constitution": "https://www.delcode.delaware.gov/constitution/index.html",
+  "provision": "Art. II, § 1",
+  "guide": "https://guides.loc.gov/law-us-delaware/legislative",
+  "chambers": [
+   "Senate",
+   "House of Representatives"
+  ],
+  "note": "Check the edition, amendments and effective date for the decision under review.",
+  "offices": [
+   [
+    "Senators",
+    "https://legis.delaware.gov/Chambers/Senate/AssemblyMembers"
+   ],
+   [
+    "Representatives",
+    "https://www.legis.delaware.gov/Chambers/House/AssemblyMembers"
+   ]
+  ]
+ },
+ {
+  "code": "DC",
+  "name": "District of Columbia",
+  "chamber": "Council of the District of Columbia",
+  "legislature": "https://dccouncil.gov/",
+  "constitution": "https://code.dccouncil.gov/us/dc/council/code/titles/1/chapters/2/index.full.html",
+  "provision": "D.C. Code §§ 1-204.04, 1-206.01–1-206.04",
+  "guide": "https://guides.loc.gov/law-us-washington-dc/legislative",
+  "chambers": [
+   "Council"
+  ],
+  "note": "Congress delegated local powers through the Home Rule Act. Check the limits and congressional review provisions for the specific measure.",
+  "offices": [
+   [
+    "Councilmembers",
+    "https://dccouncil.gov/councilmembers/"
+   ]
+  ]
+ },
+ {
+  "code": "FL",
+  "name": "Florida",
+  "chamber": "Florida Legislature",
+  "legislature": "https://www.leg.state.fl.us/",
+  "constitution": "https://www.flsenate.gov/Laws/Constitution",
+  "provision": "Art. III, § 1",
+  "guide": "https://guides.loc.gov/law-us-florida/legislative",
+  "chambers": [
+   "Senate",
+   "House of Representatives"
+  ],
+  "note": "Check the edition, amendments and effective date for the decision under review.",
+  "offices": [
+   [
+    "Senators",
+    "https://flsenate.gov/senators"
+   ],
+   [
+    "Representatives",
+    "https://flhouse.gov/Representatives"
+   ]
+  ]
+ },
+ {
+  "code": "GA",
+  "name": "Georgia",
+  "chamber": "Georgia General Assembly",
+  "legislature": "https://www.legis.ga.gov/",
+  "constitution": "https://www.legis.ga.gov/api/document/docs/default-source/joint-features-document-library/2ga-const-%28v2%29-pdf.pdf",
+  "provision": "Art. III, § I, para. I",
+  "guide": "https://guides.loc.gov/law-us-georgia/legislative",
+  "chambers": [
+   "Senate",
+   "House of Representatives"
+  ],
+  "note": "The 2025 supplement includes the constitution. Check subsequent amendments.",
+  "offices": [
+   [
+    "Senators",
+    "https://www.legis.ga.gov/members/senate"
+   ],
+   [
+    "Representatives",
+    "https://www.legis.ga.gov/members/house"
+   ]
+  ]
+ },
+ {
+  "code": "HI",
+  "name": "Hawaii",
+  "chamber": "Hawaii State Legislature",
+  "legislature": "https://www.capitol.hawaii.gov/",
+  "constitution": "https://data.capitol.hawaii.gov/hrscurrent/Vol01_Ch0001-0042F/05-CONST/CONST_.htm",
+  "provision": "Art. III, § 1",
+  "guide": "https://guides.loc.gov/law-us-hawaii/legislative",
+  "chambers": [
+   "Senate",
+   "House of Representatives"
+  ],
+  "note": "Check the edition, amendments and effective date for the decision under review.",
+  "offices": [
+   [
+    "Find legislators",
+    "https://jia.capitol.hawaii.gov/legislature/findleg.aspx"
+   ]
+  ]
+ },
+ {
+  "code": "ID",
+  "name": "Idaho",
+  "chamber": "Idaho Legislature",
+  "legislature": "https://legislature.idaho.gov/",
+  "constitution": "https://legislature.idaho.gov/statutesrules/idconst/",
+  "provision": "Art. III, § 1",
+  "guide": "https://guides.loc.gov/law-us-idaho/legislative",
+  "chambers": [
+   "Senate",
+   "House of Representatives"
+  ],
+  "note": "Check the edition, amendments and effective date for the decision under review.",
+  "offices": [
+   [
+    "Both chambers",
+    "https://legislature.idaho.gov/legislators/"
+   ]
+  ]
+ },
+ {
+  "code": "IL",
+  "name": "Illinois",
+  "chamber": "Illinois General Assembly",
+  "legislature": "https://www.ilga.gov/",
+  "constitution": "https://www.ilsos.gov/content/dam/publications/illinois-bluebook/2025-26/constitution-of-illinois.pdf",
+  "provision": "Art. IV, § 1",
+  "guide": "https://guides.loc.gov/law-us-illinois/legislative",
+  "chambers": [
+   "Senate",
+   "House of Representatives"
+  ],
+  "note": "Secretary of State Blue Book, 2025–26 edition.",
+  "offices": [
+   [
+    "Find legislators",
+    "https://ilga.gov/members/FindMyLegislator"
+   ]
+  ]
+ },
+ {
+  "code": "IN",
+  "name": "Indiana",
+  "chamber": "Indiana General Assembly",
+  "legislature": "https://iga.in.gov/",
+  "constitution": "https://iga.in.gov/publications/indiana_constitution/Indiana-Constitution-%28As-Amended-2026%29.pdf",
+  "provision": "Art. 4, § 1",
+  "guide": "https://guides.loc.gov/law-us-indiana/legislative",
+  "chambers": [
+   "Senate",
+   "House of Representatives"
+  ],
+  "note": "Assembly PDF, 2026 edition. The site may require JavaScript.",
+  "offices": [
+   [
+    "Find legislators",
+    "https://iga.in.gov/information/find-legislators"
+   ]
+  ]
+ },
+ {
+  "code": "IA",
+  "name": "Iowa",
+  "chamber": "Iowa General Assembly",
+  "legislature": "https://www.legis.iowa.gov/",
+  "constitution": "https://www.legis.iowa.gov/law/statutory/constitution",
+  "provision": "Art. III, Legislative Department, § 1",
+  "guide": "https://guides.loc.gov/law-us-iowa/legislative",
+  "chambers": [
+   "Senate",
+   "House of Representatives"
+  ],
+  "note": "Check the edition, amendments and effective date for the decision under review.",
+  "offices": [
+   [
+    "Both chambers",
+    "https://www.legis.iowa.gov/legislators/informationOnLegislators/allLegislators"
+   ]
+  ]
+ },
+ {
+  "code": "KS",
+  "name": "Kansas",
+  "chamber": "Kansas State Legislature",
+  "legislature": "https://www.kslegislature.gov/li/",
+  "constitution": "https://www.sos.ks.gov/publications/kansas-constitution.html",
+  "provision": "Art. 2, § 1",
+  "guide": "https://guides.loc.gov/law-us-kansas/legislative",
+  "chambers": [
+   "Senate",
+   "House of Representatives"
+  ],
+  "note": "Check the edition, amendments and effective date for the decision under review.",
+  "offices": [
+   [
+    "Members 2025–26",
+    "https://www.kslegislature.gov/b2025_26/legislators/"
+   ]
+  ]
+ },
+ {
+  "code": "KY",
+  "name": "Kentucky",
+  "chamber": "Kentucky General Assembly",
+  "legislature": "https://legislature.ky.gov/pages/index.aspx",
+  "constitution": "https://apps.legislature.ky.gov/Law/Constitution/Constitution",
+  "provision": "§ 29",
+  "guide": "https://guides.loc.gov/law-us-kentucky/legislative",
+  "chambers": [
+   "Senate",
+   "House of Representatives"
+  ],
+  "note": "Check the edition, amendments and effective date for the decision under review.",
+  "offices": [
+   [
+    "Both chambers",
+    "https://legislature.ky.gov/Legislators"
+   ]
+  ]
+ },
+ {
+  "code": "LA",
+  "name": "Louisiana",
+  "chamber": "Louisiana State Legislature",
+  "legislature": "https://legis.la.gov/legis/home.aspx",
+  "constitution": "https://www.legis.la.gov/legis/Law.aspx?d=206405",
+  "provision": "Art. III, § 1",
+  "guide": "https://guides.loc.gov/law-us-louisiana/legislative",
+  "chambers": [
+   "Senate",
+   "House of Representatives"
+  ],
+  "note": "The link opens the provision vesting legislative power directly.",
+  "offices": [
+   [
+    "Find legislators",
+    "https://legis.la.gov/legis/FindMyLegislators.aspx"
+   ]
+  ]
+ },
+ {
+  "code": "ME",
+  "name": "Maine",
+  "chamber": "Maine State Legislature",
+  "legislature": "https://legislature.maine.gov/",
+  "constitution": "https://legislature.maine.gov/ros/LawsOfMaine/App/views/constitution.html",
+  "provision": "Art. IV, pt. 1, § 1",
+  "guide": "https://guides.loc.gov/law-us-maine/legislative",
+  "chambers": [
+   "Senate",
+   "House of Representatives"
+  ],
+  "note": "The legislative page links to a PDF reflecting amendments through November 2023. Check for later amendments.",
+  "offices": [
+   [
+    "Senators",
+    "https://legislature.maine.gov/senate/senators"
+   ],
+   [
+    "Representatives",
+    "https://legislature.maine.gov/house/MemberProfiles/List"
+   ]
+  ]
+ },
+ {
+  "code": "MD",
+  "name": "Maryland",
+  "chamber": "Maryland General Assembly",
+  "legislature": "https://mgaleg.maryland.gov/mgawebsite/",
+  "constitution": "https://msa.maryland.gov/msa/mdmanual/43const/html/const.html",
+  "provision": "Art. III, § 1",
+  "guide": "https://guides.loc.gov/law-us-maryland/legislative",
+  "chambers": [
+   "Senate",
+   "House of Delegates"
+  ],
+  "note": "Check the edition, amendments and effective date for the decision under review.",
+  "offices": [
+   [
+    "Find legislators",
+    "https://mgaleg.maryland.gov/mgawebsite/Members/District"
+   ]
+  ]
+ },
+ {
+  "code": "MA",
+  "name": "Massachusetts",
+  "chamber": "Massachusetts General Court",
+  "legislature": "https://malegislature.gov/",
+  "constitution": "https://malegislature.gov/Laws/Constitution",
+  "provision": "Pt. II, ch. I, § I, art. I",
+  "guide": "https://guides.loc.gov/law-us-massachusetts/legislative",
+  "chambers": [
+   "Senate",
+   "House of Representatives"
+  ],
+  "note": "Check the edition, amendments and effective date for the decision under review.",
+  "offices": [
+   [
+    "Senators",
+    "https://malegislature.gov/Legislators/Members/Senate"
+   ],
+   [
+    "Representatives",
+    "https://malegislature.gov/Legislators/Members/House"
+   ]
+  ]
+ },
+ {
+  "code": "MI",
+  "name": "Michigan",
+  "chamber": "Michigan Legislature",
+  "legislature": "https://www.legislature.mi.gov/",
+  "constitution": "https://www.legislature.mi.gov/Laws/Constitution",
+  "provision": "Art. IV, § 1",
+  "guide": "https://guides.loc.gov/law-us-michigan/legislative",
+  "chambers": [
+   "Senate",
+   "House of Representatives"
+  ],
+  "note": "Check the edition, amendments and effective date for the decision under review.",
+  "offices": [
+   [
+    "Both chambers",
+    "https://www.legislature.mi.gov/Legislature/Legislators"
+   ]
+  ]
+ },
+ {
+  "code": "MN",
+  "name": "Minnesota",
+  "chamber": "Minnesota Legislature",
+  "legislature": "https://www.leg.mn.gov/",
+  "constitution": "https://www.revisor.mn.gov/constitution/",
+  "provision": "Art. IV, § 1",
+  "guide": "https://guides.loc.gov/law-us-minnesota/legislative",
+  "chambers": [
+   "Senate",
+   "House of Representatives"
+  ],
+  "note": "Section 1 identifies legislative membership. Check the rest of Article IV for procedure.",
+  "offices": [
+   [
+    "Both chambers",
+    "https://www.leg.mn.gov/leg/legislators"
+   ]
+  ]
+ },
+ {
+  "code": "MS",
+  "name": "Mississippi",
+  "chamber": "Mississippi Legislature",
+  "legislature": "https://www.legislature.ms.gov/",
+  "constitution": "https://www.sos.ms.gov/publications-external-affairs/publications/mississippi-constitution",
+  "provision": "Art. 4, § 33",
+  "guide": "https://guides.loc.gov/law-us-mississippi/legislative",
+  "chambers": [
+   "Senate",
+   "House of Representatives"
+  ],
+  "note": "Check the edition, amendments and effective date for the decision under review.",
+  "offices": [
+   [
+    "Both chambers",
+    "https://legislature.ms.gov/legislators/"
+   ]
+  ]
+ },
+ {
+  "code": "MO",
+  "name": "Missouri",
+  "chamber": "Missouri General Assembly",
+  "legislature": "https://www.senate.mo.gov/",
+  "constitution": "https://www.sos.mo.gov/pubs/constitution.asp",
+  "provision": "Art. III, § 1",
+  "guide": "https://guides.loc.gov/law-us-missouri/legislative",
+  "chambers": [
+   "Senate",
+   "House of Representatives"
+  ],
+  "note": "The legislative link opens the Senate. The Library of Congress guide also links to the House.",
+  "offices": [
+   [
+    "Senators",
+    "https://www.senate.mo.gov/Senators/SenatorDirectory"
+   ],
+   [
+    "Representatives",
+    "https://house.mo.gov/listmembers.aspx"
+   ]
+  ]
+ },
+ {
+  "code": "MT",
+  "name": "Montana",
+  "chamber": "Montana State Legislature",
+  "legislature": "https://www.legmt.gov/",
+  "constitution": "https://mca.legmt.gov/bills/mca/title_0000/chapters_index.html",
+  "provision": "Art. V, § 1",
+  "guide": "https://guides.loc.gov/law-us-montana/legislative",
+  "chambers": [
+   "Senate",
+   "House of Representatives"
+  ],
+  "note": "The 2025 Montana Code Annotated includes the constitution. Check the printed edition and subsequent amendments.",
+  "offices": [
+   [
+    "Members",
+    "https://www.legmt.gov/legislator/"
+   ]
+  ]
+ },
+ {
+  "code": "NE",
+  "name": "Nebraska",
+  "chamber": "Nebraska Legislature",
+  "legislature": "https://nebraskalegislature.gov/",
+  "constitution": "https://nebraskalegislature.gov/laws/browse-constitution.php",
+  "provision": "Art. III, § 1",
+  "guide": "https://guides.loc.gov/law-us-nebraska/legislative",
+  "chambers": [
+   "Legislature"
+  ],
+  "note": "A single legislative chamber. Check the initiative and referendum powers reserved to voters.",
+  "offices": [
+   [
+    "Senators",
+    "https://www.nebraskalegislature.gov/senators/senator_list.php"
+   ]
+  ]
+ },
+ {
+  "code": "NV",
+  "name": "Nevada",
+  "chamber": "Nevada Legislature",
+  "legislature": "https://www.leg.state.nv.us/",
+  "constitution": "https://www.leg.state.nv.us/Const/NVConst.html",
+  "provision": "Art. 4, § 1",
+  "guide": "https://guides.loc.gov/law-us-nevada/legislative",
+  "chambers": [
+   "Senate",
+   "Assembly"
+  ],
+  "note": "Check the edition, amendments and effective date for the decision under review.",
+  "offices": [
+   [
+    "Senators",
+    "https://www.leg.state.nv.us/App/Legislator/A/Senate/Current"
+   ],
+   [
+    "Assembly",
+    "https://www.leg.state.nv.us/App/Legislator/A/Assembly/Current"
+   ]
+  ]
+ },
+ {
+  "code": "NH",
+  "name": "New Hampshire",
+  "chamber": "New Hampshire General Court",
+  "legislature": "https://gc.nh.gov/",
+  "constitution": "https://50constitutions.org/nh/constitution",
+  "provision": "Pt. II, art. 2",
+  "guide": "https://guides.loc.gov/law-us-new-hampshire/legislative",
+  "chambers": [
+   "Senate",
+   "House of Representatives"
+  ],
+  "note": "The University of Wisconsin provides a searchable reference. Confirm later amendments with the state.",
+  "offices": [
+   [
+    "Senators",
+    "https://www.gc.nh.gov/senate/members/senate_roster.aspx"
+   ],
+   [
+    "Representatives",
+    "https://www.gc.nh.gov/house/members/"
+   ]
+  ]
+ },
+ {
+  "code": "NJ",
+  "name": "New Jersey",
+  "chamber": "New Jersey Legislature",
+  "legislature": "https://www.njleg.gov/",
+  "constitution": "https://www.njleg.gov/constitution",
+  "provision": "Art. IV, § I, para. 1",
+  "guide": "https://guides.loc.gov/law-us-new-jersey/legislative",
+  "chambers": [
+   "Senate",
+   "General Assembly"
+  ],
+  "note": "Check the edition, amendments and effective date for the decision under review.",
+  "offices": [
+   [
+    "Both chambers",
+    "https://njleg.gov/legislative-roster"
+   ]
+  ]
+ },
+ {
+  "code": "NM",
+  "name": "New Mexico",
+  "chamber": "New Mexico Legislature",
+  "legislature": "https://www.nmlegis.gov/",
+  "constitution": "https://www.sos.nm.gov/legislation-and-lobbying/legal-resources/nm-constitution/",
+  "provision": "Art. IV, § 1",
+  "guide": "https://guides.loc.gov/law-us-new-mexico/legislative",
+  "chambers": [
+   "Senate",
+   "House of Representatives"
+  ],
+  "note": "Check the edition, amendments and effective date for the decision under review.",
+  "offices": [
+   [
+    "Find legislators",
+    "https://www.nmlegis.gov/members/find_my_legislator"
+   ]
+  ]
+ },
+ {
+  "code": "NY",
+  "name": "New York",
+  "chamber": "New York State Legislature",
+  "legislature": "https://www.nysenate.gov/legislation",
+  "constitution": "https://dos.ny.gov/system/files/documents/2025/12/constitution-january-1-2026.pdf",
+  "provision": "Art. III, § 1",
+  "guide": "https://guides.loc.gov/law-us-new-york/legislative",
+  "chambers": [
+   "Senate",
+   "Assembly"
+  ],
+  "note": "The Senate portal provides bill histories. The constitutional text includes amendments effective January 1, 2026.",
+  "offices": [
+   [
+    "Senators",
+    "https://www.nysenate.gov/senators-committees"
+   ],
+   [
+    "Assembly",
+    "https://www.nyassembly.gov/mem/"
+   ]
+  ]
+ },
+ {
+  "code": "NC",
+  "name": "North Carolina",
+  "chamber": "North Carolina General Assembly",
+  "legislature": "https://www.ncleg.gov/",
+  "constitution": "https://www.ncleg.gov/Laws/Constitution",
+  "provision": "Art. II, § 1",
+  "guide": "https://guides.loc.gov/law-us-north-carolina/legislative",
+  "chambers": [
+   "Senate",
+   "House of Representatives"
+  ],
+  "note": "Check the edition, amendments and effective date for the decision under review.",
+  "offices": [
+   [
+    "Find legislators",
+    "https://www.ncleg.gov/FindYourLegislators"
+   ]
+  ]
+ },
+ {
+  "code": "ND",
+  "name": "North Dakota",
+  "chamber": "North Dakota Legislative Assembly",
+  "legislature": "https://ndlegis.gov/",
+  "constitution": "https://ndlegis.gov/constitution",
+  "provision": "Art. III, § 1 and Art. IV, § 1",
+  "guide": "https://guides.loc.gov/law-us-north-dakota/legislative",
+  "chambers": [
+   "Senate",
+   "House of Representatives"
+  ],
+  "note": "Article III reserves direct lawmaking powers to voters. Article IV describes the legislative assembly.",
+  "offices": [
+   [
+    "Find legislators",
+    "https://ndlegis.gov/legend/constituent/districts/public/find_my_legislator/"
+   ]
+  ]
+ },
+ {
+  "code": "OH",
+  "name": "Ohio",
+  "chamber": "Ohio General Assembly",
+  "legislature": "https://www.legislature.ohio.gov/",
+  "constitution": "https://codes.ohio.gov/ohio-constitution",
+  "provision": "Art. II, § 1",
+  "guide": "https://guides.loc.gov/law-us-ohio/legislative",
+  "chambers": [
+   "Senate",
+   "House of Representatives"
+  ],
+  "note": "Check the edition, amendments and effective date for the decision under review.",
+  "offices": [
+   [
+    "Senators",
+    "https://www.legislature.ohio.gov/members/senate-directory"
+   ],
+   [
+    "Representatives",
+    "https://legislature.ohio.gov/members/house-directory"
+   ]
+  ]
+ },
+ {
+  "code": "OK",
+  "name": "Oklahoma",
+  "chamber": "Legislature of the State of Oklahoma",
+  "legislature": "https://www.oklegislature.gov/",
+  "constitution": "https://www.oklegislature.gov/ok_constitution.html",
+  "provision": "Art. V, § 1",
+  "guide": "https://guides.loc.gov/law-us-oklahoma/legislative",
+  "chambers": [
+   "Senate",
+   "House of Representatives"
+  ],
+  "note": "Article V also reserves initiative and referendum powers to the people.",
+  "offices": [
+   [
+    "Find legislators",
+    "https://www.oklegislature.gov/findmylegislature.aspx"
+   ]
+  ]
+ },
+ {
+  "code": "OR",
+  "name": "Oregon",
+  "chamber": "Oregon Legislative Assembly",
+  "legislature": "https://www.oregonlegislature.gov/Pages/default.aspx",
+  "constitution": "https://www.oregonlegislature.gov/bills_laws/lawsstatutes/orcons.html",
+  "provision": "Art. IV, § 1",
+  "guide": "https://guides.loc.gov/law-us-oregon/legislative",
+  "chambers": [
+   "Senate",
+   "House of Representatives"
+  ],
+  "note": "Article IV also reserves initiative and referendum powers to the people.",
+  "offices": [
+   [
+    "Senators",
+    "https://www.oregonlegislature.gov/senate/Pages/SenatorsAll.aspx"
+   ],
+   [
+    "Representatives",
+    "https://www.oregonlegislature.gov/house/Pages/RepresentativesAll.aspx"
+   ]
+  ]
+ },
+ {
+  "code": "PA",
+  "name": "Pennsylvania",
+  "chamber": "Pennsylvania General Assembly",
+  "legislature": "https://www.palegis.us/",
+  "constitution": "https://www.palegis.us/statutes/consolidated/view-statute?ttl=00&txtType=PDF",
+  "provision": "Art. II, § 1",
+  "guide": "https://guides.loc.gov/law-us-pennsylvania/legislative",
+  "chambers": [
+   "Senate",
+   "House of Representatives"
+  ],
+  "note": "Check the edition, amendments and effective date for the decision under review.",
+  "offices": [
+   [
+    "Senators",
+    "https://www.palegis.us/senate/members"
+   ],
+   [
+    "Representatives",
+    "https://www.palegis.us/house/members"
+   ]
+  ]
+ },
+ {
+  "code": "RI",
+  "name": "Rhode Island",
+  "chamber": "Rhode Island General Assembly",
+  "legislature": "https://www.rilegislature.gov/",
+  "constitution": "https://www.rilegislature.gov/riconstitution/Constitution/ConstFull.aspx",
+  "provision": "Art. VI, § 2",
+  "guide": "https://guides.loc.gov/law-us-rhode-island/legislative",
+  "chambers": [
+   "Senate",
+   "House of Representatives"
+  ],
+  "note": "Check the edition, amendments and effective date for the decision under review.",
+  "offices": [
+   [
+    "Senators",
+    "https://www.rilegislature.gov/senators/default.aspx"
+   ],
+   [
+    "Representatives",
+    "https://www.rilegislature.gov/representatives/default.aspx"
+   ]
+  ]
+ },
+ {
+  "code": "SC",
+  "name": "South Carolina",
+  "chamber": "South Carolina General Assembly",
+  "legislature": "https://www.scstatehouse.gov/",
+  "constitution": "https://www.scstatehouse.gov/scconstitution/scconst",
+  "provision": "Art. III, § 1",
+  "guide": "https://guides.loc.gov/law-us-south-carolina/legislative",
+  "chambers": [
+   "Senate",
+   "House of Representatives"
+  ],
+  "note": "Check the edition, amendments and effective date for the decision under review.",
+  "offices": [
+   [
+    "Find legislators",
+    "https://www.scstatehouse.gov/legislatorssearch"
+   ]
+  ]
+ },
+ {
+  "code": "SD",
+  "name": "South Dakota",
+  "chamber": "South Dakota State Legislature",
+  "legislature": "https://sdlegislature.gov/",
+  "constitution": "https://www.sdsos.gov/general-information/about-state-south-dakota/docs/2026_South_Dakota_Constitution_20260512.pdf",
+  "provision": "Art. III, § 1",
+  "guide": "https://guides.loc.gov/law-us-south-dakota/legislative",
+  "chambers": [
+   "Senate",
+   "House of Representatives"
+  ],
+  "note": "Secretary of State PDF, 2026 edition. Check subsequent amendments.",
+  "offices": [
+   [
+    "Find legislators",
+    "https://sdlegislature.gov/Legislators/Find"
+   ]
+  ]
+ },
+ {
+  "code": "TN",
+  "name": "Tennessee",
+  "chamber": "Tennessee General Assembly",
+  "legislature": "https://www.capitol.tn.gov/",
+  "constitution": "https://50constitutions.org/tn/constitution",
+  "provision": "Art. II, § 3",
+  "guide": "https://guides.loc.gov/law-us-tennessee/legislative",
+  "chambers": [
+   "Senate",
+   "House of Representatives"
+  ],
+  "note": "The University of Wisconsin provides a searchable reference. Confirm later amendments with the state.",
+  "offices": [
+   [
+    "Senators",
+    "https://wapp.capitol.tn.gov/apps/LegislatorInfo/Directory?chamber=S"
+   ],
+   [
+    "Representatives",
+    "https://wapp.capitol.tn.gov/apps/LegislatorInfo/Directory?chamber=H"
+   ]
+  ]
+ },
+ {
+  "code": "TX",
+  "name": "Texas",
+  "chamber": "Texas Legislature",
+  "legislature": "https://capitol.texas.gov/",
+  "constitution": "https://tcss.legis.texas.gov/resources/SDocs/THETEXASCONSTITUTION.pdf",
+  "provision": "Art. III, § 1",
+  "guide": "https://guides.loc.gov/law-us-texas/legislative",
+  "chambers": [
+   "Senate",
+   "House of Representatives"
+  ],
+  "note": "Check the edition, amendments and effective date for the decision under review.",
+  "offices": [
+   [
+    "Senators",
+    "https://senate.texas.gov/members.php?sort=name"
+   ],
+   [
+    "Representatives",
+    "https://www.house.texas.gov/members"
+   ]
+  ]
+ },
+ {
+  "code": "UT",
+  "name": "Utah",
+  "chamber": "Utah State Legislature",
+  "legislature": "https://le.utah.gov/",
+  "constitution": "https://le.utah.gov/xcode/UC_1800010118000101.pdf",
+  "provision": "Art. VI, § 1",
+  "guide": "https://guides.loc.gov/law-us-utah/legislative",
+  "chambers": [
+   "Senate",
+   "House of Representatives"
+  ],
+  "note": "Check the edition, amendments and effective date for the decision under review.",
+  "offices": [
+   [
+    "Senators",
+    "https://senate.utah.gov/senate-roster/"
+   ],
+   [
+    "Representatives",
+    "https://house.utleg.gov/house-members/"
+   ]
+  ]
+ },
+ {
+  "code": "VT",
+  "name": "Vermont",
+  "chamber": "Vermont General Assembly",
+  "legislature": "https://legislature.vermont.gov/",
+  "constitution": "https://legislature.vermont.gov/statutes/constitution-of-the-state-of-vermont",
+  "provision": "Ch. II, § 2",
+  "guide": "https://guides.loc.gov/law-us-vermont/legislative",
+  "chambers": [
+   "Senate",
+   "House of Representatives"
+  ],
+  "note": "Check the edition, amendments and effective date for the decision under review.",
+  "offices": [
+   [
+    "Find legislators",
+    "https://legislature.vermont.gov/people/"
+   ]
+  ]
+ },
+ {
+  "code": "VA",
+  "name": "Virginia",
+  "chamber": "Virginia General Assembly",
+  "legislature": "https://vga.virginia.gov/",
+  "constitution": "https://law.lis.virginia.gov/constitution.pdf",
+  "provision": "Art. IV, § 1",
+  "guide": "https://guides.loc.gov/law-us-virginia/legislative",
+  "chambers": [
+   "Senate",
+   "House of Delegates"
+  ],
+  "note": "Check the edition, amendments and effective date for the decision under review.",
+  "offices": [
+   [
+    "Find legislators",
+    "https://whosmy.vga.virginia.gov/"
+   ]
+  ]
+ },
+ {
+  "code": "WA",
+  "name": "Washington",
+  "chamber": "Washington State Legislature",
+  "legislature": "https://leg.wa.gov/",
+  "constitution": "https://leg.wa.gov/state-laws-and-rules/washington-state-constitution?showall=true",
+  "provision": "Art. II, § 1",
+  "guide": "https://guides.loc.gov/law-us-washington/legislative",
+  "chambers": [
+   "Senate",
+   "House of Representatives"
+  ],
+  "note": "Check the edition, amendments and effective date for the decision under review.",
+  "offices": [
+   [
+    "Both chambers",
+    "https://leg.wa.gov/legislators?activeView=MemberList"
+   ]
+  ]
+ },
+ {
+  "code": "WV",
+  "name": "West Virginia",
+  "chamber": "West Virginia Legislature",
+  "legislature": "https://home.wvlegislature.gov/",
+  "constitution": "https://home.wvlegislature.gov/constitution-of-west-virginia/",
+  "provision": "Art. VI, § 1",
+  "guide": "https://guides.loc.gov/law-us-west-virginia/legislative",
+  "chambers": [
+   "Senate",
+   "House of Delegates"
+  ],
+  "note": "Check the edition, amendments and effective date for the decision under review.",
+  "offices": [
+   [
+    "Find legislators",
+    "https://home.wvlegislature.gov/lawmaker-search/"
+   ]
+  ]
+ },
+ {
+  "code": "WI",
+  "name": "Wisconsin",
+  "chamber": "Wisconsin Legislature",
+  "legislature": "https://legis.wisconsin.gov/",
+  "constitution": "https://legis.wisconsin.gov/lrb/nav/constitution",
+  "provision": "Art. IV, § 1",
+  "guide": "https://guides.loc.gov/law-us-wisconsin/legislative",
+  "chambers": [
+   "Senate",
+   "Assembly"
+  ],
+  "note": "Check the edition, amendments and effective date for the decision under review.",
+  "offices": [
+   [
+    "Find legislators",
+    "https://maps.legis.wisconsin.gov/"
+   ]
+  ]
+ },
+ {
+  "code": "WY",
+  "name": "Wyoming",
+  "chamber": "Wyoming State Legislature",
+  "legislature": "https://wyoleg.gov/",
+  "constitution": "https://sos.wyo.gov/Forms/Publications/WYConstitution.pdf",
+  "provision": "Art. 3, § 1",
+  "guide": "https://guides.loc.gov/law-us-wyoming/legislative",
+  "chambers": [
+   "Senate",
+   "House of Representatives"
+  ],
+  "note": "Secretary of State PDF includes amendments through November 18, 2024. Check subsequent amendments.",
+  "offices": [
+   [
+    "Both chambers",
+    "https://wyoleg.gov/Legislators"
+   ]
+  ]
+ }
+]

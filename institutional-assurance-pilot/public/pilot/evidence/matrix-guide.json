@@ -1,0 +1,16 @@
+{
+  "title": "Kapukai Eagle Eyes · Defect matrix",
+  "purpose": "Practice comparing fictional records. A flag identifies a question for a person to check.",
+  "privacy": "Files, pasted text and results are held in the current tab. The browser loads the application, models and selected fictional samples. The matrix has no server upload, automatic sharing or case storage. Reloading or clearing loses your work.",
+  "tools": [
+    "PDF.js reads selectable text. A page that already contains text may also include images that go unread.",
+    "Optional local Tesseract OCR reads printed English from images, empty PDF pages and likely scans with partial text. Force OCR before adding a document to check every page within the 160-scan allowance. When OCR replaces selectable text, you can compare both in Sources.",
+    "Rules compare complete dates, some amounts and selected opposing statements. Dates with numeric slashes or short dashes assume U.S. month/day/year. The same identifier is required for automatic cross-record value checks. Identity, sequence and revisions need human review.",
+    "Audio needs a time-stamped excerpt you enter yourself. The fictional sample has a supplied transcript.",
+    "The PDF comparison panel counts possible conflicts in eligible text. It cannot determine accuracy or legal significance.",
+    "A small offline logistic regression model selects English PDF and excerpt passages by topic. It was trained on synthetic examples. It can misclassify or miss statements. It displays up to one excerpt per topic per document, checking eligible English text throughout the document with more highlights available by page. It cannot identify truth or decide a dispute.",
+    "An optional browser language model can suggest questions about up to two selected sections of 4,500 characters each. It may require a device download. Excerpt matching filters its output, but cannot validate its interpretation. No remote fallback."
+  ],
+  "review": "People check the sources, record decisions and follow up. No automated filing, signing, messaging or remote AI review takes place.",
+  "development": "AI assisted with design, code, testing and fictional examples."
+}

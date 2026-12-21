@@ -1,0 +1,14 @@
+
+.kp-tool-menu{display:flex;flex-wrap:wrap;align-items:center;gap:.6rem 1.25rem;letter-spacing:normal}
+header .kp-tool-menu a{font:600 1rem/1.4 Source,system-ui,sans-serif;letter-spacing:normal;color:white;text-decoration:none}
+header .kp-tool-menu a:hover,header .kp-tool-menu a:focus-visible{text-decoration:underline;text-underline-offset:.25em}
+.kp-tool-header>div{flex-wrap:wrap}
+.kp-tool-header a:focus-visible{outline:3px solid #f1d296;outline-offset:4px}
+.kp-tool-warning{background:#fcf5e7;color:#413523;border-left:4px solid #af7b38;font:400 1.05rem/1.43 Source,system-ui,sans-serif;margin:1rem 0 1.4rem;padding:.88rem 1.1rem}
+#consentPanel.kp-tool-consent{margin-top:1.4rem}
+#drop #demo{min-height:44px;background:#0e6355}
+.kp-tool-consent #pilotAccept{white-space:normal;text-align:left}
+.kp-tool-consent .kp-tool-policies{display:flex;gap:.5rem 1.3rem;flex-wrap:wrap;font-size:1rem;line-height:1.44}
+.kp-tool-consent .kp-tool-policies a{text-underline-offset:3px}
+#drop .kp-tool-note,#textPanel .kp-tool-note{font-size:1rem;color:#782030;margin:.25rem 0 .75rem}
+@media(max-width:540px){.kp-tool-menu{gap:.55rem 1rem}.kp-tool-consent .row button{max-width:100%;white-space:normal}.kp-tool-header>div{gap:.9rem}}

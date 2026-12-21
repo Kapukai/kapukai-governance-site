@@ -1,0 +1,16 @@
+{
+  "$schema":"https://json-schema.org/draft/2020-12/schema",
+  "$id":"urn:kapukai:evidence:v0.1",
+  "title":"Future private evidence store (not deployed)",
+  "type":"object","additionalProperties":false,
+  "required":["evidence_id","tenant_id","owner_id","classification","storage_ref","retention_until"],
+  "properties":{
+    "evidence_id":{"type":"string","format":"uuid"},
+    "tenant_id":{"type":"string","format":"uuid"},
+    "owner_id":{"type":"string","format":"uuid"},
+    "classification":{"enum":["fictional","restricted"]},
+    "storage_ref":{"type":"string","minLength":1},
+    "sha256":{"type":"string","pattern":"^[a-f0-9]{64}$"},
+    "retention_until":{"type":"string","format":"date-time"}
+  }
+}

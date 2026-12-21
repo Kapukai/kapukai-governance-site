@@ -1,0 +1,10 @@
+KAPUKAI — DRAFT PRIVACY POLICY • v0.1
+December 21, 2026 | For legal review; current pilot practices and proposed future controls.
+
+Current pilot: No signup or identity is requested. The matrix processes invented records, extracts, classifications, notes and review history in the browser tab. It does not intentionally upload these records or save them in a Kapukai database, cookies or browser persistent storage. Do not enter real or personal information. The hosting provider receives normal web requests and may retain technical access/security logs under its own practices; anonymous access does not mean untraceable internet use. The optional compatible on-device browser model may download model assets; the matrix does not call a cloud AI service.
+
+Consent: Pilot acknowledgement and optional learning preference are separate. Local consent events include a random session ID, time, version, decision and receipt checksum. No filename, content, account, name or email is included. Receipts can be downloaded deliberately; their contents are not transmitted or verified by Kapukai. The optional preference does not activate any collection, research ingestion or training.
+
+Your controls: Clear records, withdraw the optional preference, or forget permissions and clear your work. Closing or reloading the page discards in-tab state; downloaded receipts remain with you. This does not remove original files, browser/OS artifacts or provider logs. Avoid shared devices. No persistent consent ledger is running.
+
+Future proposal (disabled): Before any real-data launch, disclose controller identity, contact and rights request channel; data categories, purposes, legal bases, recipients/subprocessors, transfer locations, retention and deletion, access and correction, security, breach handling, complaint routes and jurisdiction-specific rights. Production evidence must be access-restricted and separate from learning data. Do not treat de-identification as a guarantee of anonymity. No data sales, advertising reuse or model training are authorized by this pilot. Legal review and explicit founder approval are required for any new processing.

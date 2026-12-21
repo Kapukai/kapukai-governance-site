@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="referrer" content="no-referrer" />
+    <meta name="robots" content="noindex,nofollow" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'none'; script-src 'self' 'wasm-unsafe-eval'; style-src 'self'; img-src 'self' blob: data:; font-src 'self'; media-src blob:; worker-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'"
+    />
+    <title>Evidence Matrix · Kapukai Governance Lab</title>
+<meta name="description" content="The fictional notice shows $850. The ledger shows $580. Trace the difference in the Evidence Matrix."><meta name="theme-color" content="#101b2a">
+<link rel="canonical" href="https://kapukai-assurance-pilot.vercel.app/pilot/evidence/"><link rel="icon" href="/pilot/favicon.ico" sizes="any"><link rel="icon" type="image/png" sizes="32x32" href="/pilot/favicon-32.png"><link rel="icon" type="image/png" sizes="96x96" href="/pilot/favicon-96.png"><link rel="icon" href="/pilot/favicon.svg" type="image/svg+xml" sizes="any"><link rel="apple-touch-icon" sizes="180x180" href="/pilot/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="en_US">
+<meta property="og:site_name" content="Kapukai Governance Lab">
+<meta property="og:title" content="One case. Two amounts. · Kapukai">
+<meta property="og:description" content="The fictional notice shows $850. The ledger shows $580. Trace the difference in the Evidence Matrix.">
+<meta property="og:url" content="https://kapukai-assurance-pilot.vercel.app/pilot/evidence/">
+<meta property="og:image" content="https://kapukai-assurance-pilot.vercel.app/pilot/share/evidence.jpg">
+<meta property="og:image:secure_url" content="https://kapukai-assurance-pilot.vercel.app/pilot/share/evidence.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The fictional notice shows $850. The ledger shows $580. Trace the difference in the Evidence Matrix.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="One case. Two amounts.">
+<meta name="twitter:description" content="The fictional notice shows $850. The ledger shows $580. Trace the difference in the Evidence Matrix.">
+<meta name="twitter:image" content="https://kapukai-assurance-pilot.vercel.app/pilot/share/evidence.jpg">
+<meta name="twitter:image:alt" content="The fictional notice shows $850. The ledger shows $580. Trace the difference in the Evidence Matrix.">
+    <link rel="stylesheet" href="/pilot/evidence/matrix.css" />
+    <script type="module" src="/pilot/evidence/matrix.js"></script>
+  <link rel="stylesheet" href="/pilot/tools.css"></head>
+  <body>
+    <header class="kp-tool-header">
+      <div>
+        <a href="/pilot/" aria-label="Kapukai public pilot"
+          >KAPUKAI<small>GOVERNANCE LAB</small></a
+        ><section class="kp-tool-menu" aria-label="Pilot links"><a href="/pilot/">Pilot home</a><a href="/pilot/remedies/" target="_blank" rel="noopener noreferrer">Find a remedy</a><a href="/pilot/rules/" target="_blank" rel="noopener noreferrer">Pilot rules</a></section>
+      </div>
+    </header>
+    <main>
+      <section class="box consent kp-tool-consent" id="consentPanel" aria-labelledby="consentTitle">
+        <h2 id="consentTitle">Before you try the Evidence Matrix</h2>
+        <p><strong>Experimental prototype. Use at your own risk.</strong> This tool can miss or misread evidence. Verify every result. Never rely on it for legal deadlines, filings or safety decisions.</p><p>Adults may practice with invented records they have permission to use. Keep real cases, sensitive information and children’s data out, including in filenames and notes. Your work stays in this tab. No account, payment or contribution is required.</p>
+        <p class="kp-tool-policies"><a href="/pilot/rules/" target="_blank" rel="noopener noreferrer">Pilot rules</a><a href="/pilot/evidence/matrix-terms.txt" target="_blank" rel="noopener">Draft Terms of Service</a><a href="/pilot/evidence/matrix-privacy.txt" target="_blank" rel="noopener">Draft Privacy Policy</a><a href="/pilot/evidence/matrix-contribution.txt" target="_blank" rel="noopener">Draft Data Contribution Agreement</a></p>
+        <small>Version KCLP-0.1 · Legal review pending. Acknowledgement is for this fictional-record pilot only.</small>
+        <div class="row"><button id="pilotAccept" type="button" disabled>I’m 18 or older. I accept the pilot rules and will use fictional records only.</button></div>
+        <p id="consentStatus" role="status" aria-live="polite">Waiting for acknowledgement.</p>
+        <details id="privacyControls">
+          <summary>Privacy controls &amp; optional learning preference</summary>
+          <p>Optional and off by default. This preference records interest in this tab only. You can withdraw it at any time without losing access. No data contribution, training or research is authorized. Any future program will ask separately.</p>
+          <div class="row"><button type="button" id="learnGrant" class="light" disabled>Record interest in future learning</button><button type="button" id="learnRevoke" class="light" disabled>Withdraw preference</button></div>
+          <div class="row"><button type="button" id="consentReceipt" class="light" disabled>Download local consent receipt</button><button type="button" id="forgetConsent" class="light" disabled>Forget permissions &amp; clear work</button></div>
+          <small id="receiptStatus" role="status">The unsigned local receipt includes a random session ID, dates, choices and policy versions. It contains no evidence. Keep it private. Your downloaded file remains on this device after you clear this tab.</small>
+          <p><small>Real data, persistent evidence, cloud AI transfer, billing and research ingestion are disabled. No production agreement or research license is granted.</small></p>
+        </details>
+      </section>
+      <section class="hero" aria-labelledby="title">
+        <div>
+          <div class="tag">Public pilot　 /　 Fictional records only</div>
+          <h1 id="title">Evidence Matrix</h1>
+          <p>
+            Read a PDF on this device. See key passages, check dates and compare
+            what different records say about the same event.
+          </p>
+          <small>See whether a fictional $850 approval led to payment. Then add the sample receipt to check what changed. A local AI model highlights
+            passages for you to verify, even when a file has no case number.</small>
+        </div>
+        <div id="drop">
+          <input id="pick" multiple hidden type="file" />
+          <b id="dropTitle">Drop fictional records here</b><p class="kp-tool-note">No real files, names or sensitive data.</p>
+          <div class="row">
+            <button id="demo" type="button" disabled>Try the $850 sample</button><button id="choose" class="light" disabled>Choose files</button
+            ><button id="court" class="light" disabled>Try court PDFs</button
+            ><button id="receipt" hidden class="light">
+              Add sample receipt
+            </button>
+          </div>
+          <div id="alternates"><button id="paste" class="link" disabled>Paste text</button>
+            </div>
+          <small
+            >PDF · PNG · JPG · M4A · MP3 · WAV · OGG · WebM · MP4 audio<br />30
+            files · 40 MiB total · Audio only for recordings</small
+          >
+          <label class="check"
+            ><input id="ocr" type="checkbox" checked /> Read printed English in
+            images and scans locally</label>
+          <label class="check" id="forceWrap"><input id="force" type="checkbox" />
+            Try OCR on every PDF page, even with text (slower)</label>
+        </div>
+      </section>
+      <section id="textPanel" class="box" hidden aria-label="Paste an excerpt">
+        <h2>Paste text from a practice record</h2>
+        <p>Use this if a fictional PDF won’t open or the text is garbled. Each entry becomes a separate source. Keep the original wording and review spelling.</p>
+        <p class="kp-tool-note">Use made-up labels and text. Never paste personal, sensitive or confidential information.</p><label class="field">Source label <input type="text" id="pasteName" maxlength="100" autocomplete="off" placeholder="Practice notice, page 2" /></label>
+        <label class="field">Excerpt <textarea id="pasteValue" maxlength="60000" rows="6" autocomplete="off" spellcheck="false"></textarea></label>
+        <div class="row"><button id="pasteRead">Analyze excerpt</button><button id="pasteCancel" class="light">Cancel</button></div>
+      </section>
+      <p class="privacy">
+        <b>Files stay in this tab.</b> The matrix doesn’t send your records to
+        Kapukai or other visitors. Clearing, reloading or closing the tab erases
+        your work. Keep real case files and personal details out of this pilot.
+      </p>
+      <details id="rules">
+        <summary>How matching, AI and limits work</summary>
+        <p>For each PDF or pasted excerpt, a small English text classifier trained on fictional examples selects passages about notice, hearings, decisions, corrections, payments and filings. It can miss or mislabel passages. Check every quote against the original.</p>
+        <p>Separate rules compare dates, amounts and opposing statements. Automatic comparisons across records require one shared identifier, such as <b>Case No. TEST-2026-104</b>. The timeline also works without an ID. Numeric dates use U.S. month/day/year. A flag is a question for review.</p>
+        <p>With text recognition on, the reader checks printed English in images, scans and PDFs with partial text over a scan. Open All pages to check coverage. Pick Check or reread to run OCR on a single page. Compare the OCR draft with the original. Audio needs a typed excerpt and a start time.</p>
+        <p>In supported browsers, you can ask the device’s own language model for review questions about selected pages. The browser may need to download a model first. The matrix does not send document text to a cloud model. Check all generated questions yourself.</p>
+        <p>
+          Each batch can contain up to 160 PDF pages. We try up to
+          160 scans or images per batch, up to 20 megapixels each. The text limit
+          is two million characters. File fingerprints identify matching bytes,
+          without proving authenticity. Reviewers control all edits to working
+          copies and outcome checks.
+        </p>
+        <a
+          href="/pilot/evidence/matrix-guide.json"
+          rel="noopener noreferrer"
+          target="_blank"
+          >How the tools process your files</a
+        >
+      </details>
+      <noscript>Enable JavaScript to run this exercise.</noscript>
+      <div id="status" role="status" aria-live="polite">
+        Loading the PDF reader and local model…
+      </div>
+      <button id="cancelRead" type="button" hidden>Stop reading</button>
+      <div id="output" hidden>
+        <div class="top">
+          <b id="name"></b><button class="link" id="reset">Clear batch</button>
+        </div>
+        <div id="coverage"></div>
+        <nav aria-label="Batch views">
+          <button id="matrix"></button><button id="pages"></button><button id="sources"></button
+          ><button id="time"></button><button id="remedy"></button
+          ><button id="history"></button>
+        </nav>
+        <div id="body" tabindex="-1"></div>
+      </div>
+      <section id="empty">
+        <div>
+          <span>01</span><b>Compare</b>See each possible error beside its
+          source.
+        </div>
+        <div>
+          <span>02</span><b>Review</b>Check the record and record your
+          reasoning.
+        </div>
+        <div>
+          <span>03</span><b>Follow up</b>Assign the next check and trace the
+          outcome.
+        </div>
+      </section>
+    </main>
+    <footer>
+      <div class="signature">
+        KAPUKAI　 /　 EAGLE EYES　 ·　 HUMAN &gt; LABEL　 /　 TRUTH AS A PUBLIC
+        UTILITY
+      </div>
+    </footer>
+  </body>
+</html>

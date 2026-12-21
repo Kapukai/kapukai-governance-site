@@ -1,0 +1,149 @@
+/* All styles belong to the mounted inbox. Fonts use the host page's local assets. */
+.kp-mail {
+  --km-ink: #122b40;
+  --km-muted: #516579;
+  --km-border: #d7e1e4;
+  --km-teal: #096456;
+  --km-pale: #e4f4ef;
+  --km-paper: #fff;
+  container: km-inbox / inline-size;
+  color: var(--km-ink);
+  font: 17px/1.48 Source, "Source Sans 3", "Segoe UI", sans-serif;
+  text-align: left;
+  min-width: 0;
+  overflow-wrap: anywhere;
+  scroll-margin-top: 2rem;
+}
+.kp-mail *, .kp-mail *::before, .kp-mail *::after {box-sizing: border-box}
+.kp-mail [hidden] {display: none !important}
+.kp-mail :is(h2,h3,h4,p,ol) {margin: 0}
+.kp-mail button, .kp-mail summary, .kp-mail a {cursor: pointer;touch-action: manipulation}
+.kp-mail button {
+  appearance: none;
+  color: var(--km-ink);
+  background: transparent;
+  border: 0;
+  border-radius: 0;
+  margin: 0;
+  padding: 0;
+  font: 600 15px/1.25 Source, "Source Sans 3", "Segoe UI", sans-serif;
+  text-transform: none;
+  text-align: center;
+  min-height: 40px;
+  white-space: normal;
+  letter-spacing: normal;
+}
+.kp-mail button:disabled {cursor: default;opacity: .5}
+.kp-mail button:hover {filter: none}
+.kp-mail :is(button,a,summary):focus-visible {outline: 3px solid #137f93;outline-offset: 2px}
+.kp-mail :is(.km-reader,.km-empty):focus {outline: none}
+.kp-mail .km-shell {
+  margin: 0;
+  background: var(--km-paper);
+  border: 1px solid #c8d4d9;
+  border-radius: 14px;
+  box-shadow: 0 6px 16px #11273808;
+  overflow: hidden;
+}
+.kp-mail .km-toolbar {display:flex; align-items:center; gap:12px;padding:13px 20px;background:#10263b;color:#fff;flex-wrap:wrap}
+.kp-mail .km-title {font: 600 20px/1.2 Source, "Source Sans 3", "Segoe UI", sans-serif;letter-spacing:-.02em;color:#fff}
+.kp-mail .km-count {display:inline-grid;place-items:center;min-width:25px;min-height:25px;padding:2px 7px;background:#c7eee2;color:#14584e;border-radius:20px;font-size:14px;font-variant-numeric:tabular-nums;font-weight:700}
+.kp-mail .km-session {margin-left:auto;color:#d6e6ed;font-size:15px}
+.kp-mail .km-clear {padding:0 12px;color:#fff;border:1px solid #7e94a2;border-radius:7px}
+.kp-mail .km-clear:hover:enabled {background:#254764}
+.kp-mail .km-clear:focus-visible {outline-color:#a7eae1}
+.kp-mail .km-notice {font-size:15px;color:var(--km-teal);background:#eaf7f2}
+.kp-mail .km-notice:not(:empty) {border-bottom:1px solid #cde3dc;padding:9px 20px}
+.kp-mail .km-empty {display:flex;gap:22px;align-items:center;justify-content:center;padding:clamp(25px,4vw,48px) 20px}
+.kp-mail .km-envelope {display:block;position:relative;width:45px;height:32px;flex-shrink:0;border:2px solid #278675;border-radius:6px;background:var(--km-pale);overflow:hidden}
+.kp-mail .km-envelope::before {content:'';position:absolute;width:35px;height:35px;top:-22px;left:3px;transform:rotate(45deg);border:2px solid #278675;border-radius:4px;background:var(--km-paper)}
+.kp-mail .km-empty-title {font: 400 23px/1.25 Lora, Georgia, serif;letter-spacing:-.015em}
+.kp-mail .km-muted {font-size:16px;color:var(--km-muted);margin-top:4px}
+.kp-mail .km-deck {display:grid;grid-template-columns:minmax(230px,30%) minmax(0,1fr);align-items:stretch}
+.kp-mail .km-rail {background:#f5f8f8;border-right:1px solid var(--km-border);min-width:0}
+.kp-mail .km-filters {display:flex;align-items:center;flex-wrap:wrap;gap:4px;padding:12px;border-bottom:1px solid var(--km-border)}
+.kp-mail .km-filter {color:var(--km-muted);padding:7px 10px;border-radius:7px;min-height:35px;font-size:14px}
+.kp-mail .km-filter:hover {background:#e2ecec}
+.kp-mail .km-filter[aria-pressed=true] {background:#d5ede6;color:#07574f}
+.kp-mail .km-list {max-height:min(80vh,800px);overflow-y:auto;overscroll-behavior-y:contain}
+.kp-mail .km-item {display:flex;flex-direction:column;gap:5px;text-align:left;width:100%;padding:16px 17px 18px;border-bottom:1px solid var(--km-border);transition:background .15s}
+.kp-mail .km-item:hover {background:#eef4f3}
+.kp-mail .km-item[aria-current=true] {box-shadow:inset 4px 0 #087363;background:var(--km-paper)}
+.kp-mail .km-item:focus-visible {outline-offset:-4px}
+.kp-mail .km-line,.kp-mail .km-strip,.kp-mail .km-address,.kp-mail .km-actions {display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.kp-mail .km-line {justify-content:space-between;width:100%;margin-bottom:4px}
+.kp-mail .km-id {font-size:14px;font-weight:500;line-height:1.35;color:var(--km-muted);font-variant-numeric:tabular-nums}
+.kp-mail .km-office,.kp-mail .km-snippet {display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden;max-width:100%;line-height:1.3;overflow-wrap:anywhere}
+.kp-mail .km-office {font-size:17px}
+.kp-mail .km-snippet {color:var(--km-muted);font-size:15px;font-weight:400}
+.kp-mail .km-badge {display:inline-flex;align-items:center;gap:6px;padding:4px 8px;color:#24586a;background:#e7f0f5;border-radius:6px;font-size:13px;font-weight:600;line-height:1.2}
+.kp-mail .km-badge[data-phase=held] {background:#fff0d2;color:#7d4500}
+.kp-mail .km-badge[data-phase=follow] {background:#e9e9fb;color:#474586}
+.kp-mail .km-badge[data-phase=reply] {background:var(--km-pale);color:#08634e}
+.kp-mail .km-reader {padding:18px clamp(19px,3.2vw,38px) 12px;background:#fff;min-width:0;scroll-margin-top:16px}
+.kp-mail .km-strip {gap:10px}
+.kp-mail .km-discard {margin-left:auto;color:#933542}
+.kp-mail .km-undo {color:#435b70;padding:0 6px}
+.kp-mail :is(.km-discard,.km-undo):hover:enabled {text-decoration:underline}
+.kp-mail .km-subject {color:var(--km-ink);font:400 clamp(23px,2.2vw,30px)/1.27 Lora,Georgia,serif;letter-spacing:-.025em;margin:10px 0 13px}
+.kp-mail .km-address {padding-bottom:17px;border-bottom:1px solid var(--km-border);gap:4px 10px;font-size:15px}
+.kp-mail .km-to {color:var(--km-muted);font-weight:600}
+.kp-mail .km-address-text {color:var(--km-ink)}
+.kp-mail .km-route {margin-left:auto;color:var(--km-teal);font:600 15px/1.4 Source,"Source Sans 3","Segoe UI",sans-serif;text-underline-offset:3px}
+.kp-mail .km-warning {background:#fff6e5;color:#6a410e;border-left:3px solid #b97610;border-radius:3px 7px 7px 3px;padding:12px 16px;margin-top:18px}
+.kp-mail .km-warning-label {font-size:16px}
+.kp-mail .km-warning .km-explain {color:inherit}
+.kp-mail .km-letter {padding:22px 0;max-width:73ch;white-space:pre-wrap;line-height:1.6;user-select:text}
+.kp-mail .km-actions {gap:10px}
+.kp-mail :is(.km-primary,.km-button) {border:1px solid #b2c5cd;border-radius:7px;padding:10px 15px;font-size:16px;background:#fff}
+.kp-mail .km-button:hover:enabled {background:#eff5f4}
+.kp-mail .km-primary {background:var(--km-teal);border-color:var(--km-teal);color:#fff}
+.kp-mail .km-primary:hover:enabled {background:#094d43}
+.kp-mail .km-follow {padding:18px 0 20px;margin:21px 0 0;border-block:1px solid var(--km-border)}
+.kp-mail .km-minor {font:600 18px/1.3 Source,"Source Sans 3","Segoe UI",sans-serif;color:var(--km-ink)}
+.kp-mail .km-explain {margin:4px 0;color:var(--km-muted);font-size:16px}
+.kp-mail .km-follow .km-actions {margin-top:10px}
+.kp-mail .km-history {background:none;border:0;padding:0;margin:0}
+.kp-mail .km-summary {font-size:16px;font-weight:600;padding:13px 0;color:var(--km-teal)}
+.kp-mail .km-timeline {padding:0 0 12px;list-style:none;font-size:15px}
+.kp-mail .km-event {display:flex;gap:5px 17px;align-items:baseline;flex-wrap:wrap;padding:8px 0;border-top:1px solid #edf1f2}
+.kp-mail .km-time {font-size:14px;color:var(--km-muted);font-variant-numeric:tabular-nums}
+@container km-inbox (max-width: 715px) {
+  .kp-mail .km-deck {display:block}
+  .kp-mail .km-rail {border-right:0;border-bottom:1px solid var(--km-border)}
+  .kp-mail .km-list {max-height:230px}
+  .kp-mail .km-item {gap:3px;padding:11px 16px}
+  .kp-mail .km-office,.kp-mail .km-snippet {-webkit-line-clamp:1}
+  .kp-mail .km-line {margin-bottom:2px}
+  .kp-mail .km-filters {padding:8px 12px}
+  .kp-mail .km-letter {padding-block:17px}
+}
+@container km-inbox (max-width: 420px) {
+  .kp-mail .km-toolbar {padding:11px 14px;gap:7px 10px}
+  .kp-mail .km-session {order:4;flex-basis:100%;font-size:14px}
+  .kp-mail .km-clear {margin-left:auto}
+  .kp-mail .km-reader {padding-inline:16px}
+  .kp-mail .km-address {gap:6px}
+  .kp-mail .km-route {margin:3px 0 0;flex-basis:100%}
+  .kp-mail .km-primary,.kp-mail .km-button {flex:1 1 auto;min-height:44px}
+  .kp-mail .km-empty {gap:15px;padding:22px 16px;align-items:flex-start}
+  .kp-mail .km-envelope {margin-top:4px}
+  .kp-mail .km-subject {font-size:22px}
+}
+@media(prefers-reduced-motion: reduce) {
+  .kp-mail .km-item {transition:none}
+}
+.kp-mail .km-files {display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.kp-mail .km-about {padding:10px 20px;color:var(--km-muted);background:#f7f9f9;border-bottom:1px solid var(--km-border);font-size:15px}
+.kp-mail .km-imported {font-size:15px;color:#614c24;background:#fffaed;padding:10px 12px;margin:14px 0 0;border-radius:6px}
+@container km-inbox (max-width: 640px) {
+  .kp-mail .km-toolbar {gap:10px}
+  .kp-mail .km-files {flex:1 1 100%;gap:6px}
+  .kp-mail .km-files button {padding:7px 11px;min-height:41px}
+  .kp-mail .km-files .km-clear:last-child {margin-left:auto}
+  .kp-mail .km-session {order:0;flex-basis:auto}
+  .kp-mail .km-about {padding:11px 14px}
+}
+@container km-inbox (max-width: 345px) {
+  .kp-mail .km-files button {padding-inline:7px;font-size:14px}
+}

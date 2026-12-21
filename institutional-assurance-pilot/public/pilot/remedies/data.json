@@ -1,0 +1,825 @@
+{
+  "edition": "2026-12-21.1",
+  "reviewed": "2026-12-21",
+  "cases": [
+    {
+      "id": "record",
+      "label": "My record is wrong",
+      "kind": "Credit report",
+      "ask": "Did a dispute change the report?",
+      "area": "United States · Consumer credit",
+      "law": "an inaccurate entry on a U.S. consumer credit report",
+      "result": "Report changed",
+      "headline": "206 of 262",
+      "detail": "participants who disputed an item saw at least one credit report change.",
+      "fact": "In a Federal Trade Commission study of 1,001 volunteers, 262 disputed an item. Researchers compared the reports before and after the disputes and found changes for 206 participants.",
+      "gap": "A partial change counts. This study does not show that 206 people corrected every error, improved their scores or obtained credit.",
+      "who": "The credit reporting company and the organization that supplied the entry.",
+      "act": "Identify the exact entry. Keep the original evidence and follow the Consumer Financial Protection Bureau’s instructions to dispute it with the reporting company and the information provider.",
+      "proof": "Compare the disputed field on the new report with the source document. If another organization relied on the old version, check its copy too.",
+      "fallback": "If the entry persists, keep both reports and the dispute result. Check the CFPB’s current requirements before making a complaint about a credit reporting company.",
+      "source": [
+        [
+          "FTC study results · 2013",
+          "https://www.ftc.gov/news-events/news/press-releases/2013/02/ftc-study-five-percent-consumers-had-errors-their-credit-reports-could-result-less-favorable-terms"
+        ],
+        [
+          "FTC report to Congress · 2012",
+          "https://www.ftc.gov/sites/default/files/documents/reports/section-319-fair-and-accurate-credit-transactions-act-2003-fifth-interim-federal-trade-commission/130211factareport.pdf#page=8"
+        ]
+      ],
+      "route": [
+        [
+          "Dispute instructions",
+          "https://www.consumerfinance.gov/ask-cfpb/how-do-i-dispute-an-error-on-my-credit-report-en-314/"
+        ],
+        [
+          "Complaint requirements",
+          "https://www.consumerfinance.gov/complaint/"
+        ]
+      ],
+      "checks": [
+        "Identify the exact disputed entry",
+        "Keep the investigation result and revised report",
+        "Compare each affected copy with the source"
+      ],
+      "category": "Record accuracy",
+      "related": [
+        "cfpb"
+      ],
+      "history": {
+        "defectClass": "Record accuracy",
+        "action": "Dispute with credit reporting company",
+        "events": [
+          {
+            "date": "2012",
+            "event": "FTC report to Congress on credit reporting accuracy",
+            "sourceIndex": 1
+          },
+          {
+            "date": "2013",
+            "event": "FTC published the study findings for consumers",
+            "sourceIndex": 0
+          }
+        ],
+        "measure": "206 of 262 disputing participants had a modification.",
+        "unknown": "Time to individual correction and downstream use are unknown.",
+        "recurrence": null,
+        "financialRecoveryUSD": null
+      }
+    },
+    {
+      "id": "records",
+      "label": "I never got the records",
+      "kind": "Federal records request",
+      "ask": "Did anyone get the records released?",
+      "area": "United States · Federal FOIA",
+      "law": "a delayed federal Freedom of Information Act request",
+      "result": "Records released",
+      "headline": "January 13, 2010",
+      "detail": "is the release date recorded for a federal request first made in 2005.",
+      "fact": "The Office of Government Information Services (OGIS) received the dispute on December 10, 2009. Its case log records contact with the Defense Intelligence Agency, release on January 13, 2010 and closure two days later. See case 09-0023, page 4.",
+      "gap": "This case documents a release. The log alone cannot establish completeness, an average wait or the chance that mediation will work elsewhere.",
+      "who": "The federal agency handling the request and its FOIA Public Liaison. OGIS can assist with disputes.",
+      "act": "Check the tracking number, original scope and latest response. Ask the agency or liaison which part is still pending and what step comes next.",
+      "proof": "Match the actual files to each requested item and check the dates covered. Note missing attachments, redactions and unresolved portions.",
+      "fallback": "Review the agency’s appeal instructions and deadlines independently. For assistance with an unresolved dispute, consult OGIS. State and local requests use different procedures.",
+      "source": [
+        [
+          "National Archives · case 09-0023, p. 4",
+          "https://www.archives.gov/files/ogis/case-log/2011-09-30-full.pdf#page=4"
+        ]
+      ],
+      "route": [
+        [
+          "Federal FOIA guidance",
+          "https://www.foia.gov/faq.html"
+        ],
+        [
+          "Request OGIS assistance",
+          "https://www.archives.gov/ogis/mediation-program/request-assistance"
+        ]
+      ],
+      "checks": [
+        "Locate the original request and tracking number",
+        "Match the release to the items requested",
+        "List any missing records or unresolved redactions"
+      ],
+      "category": "Access to records",
+      "related": [
+        "foia",
+        "archives"
+      ],
+      "history": {
+        "defectClass": "Access to records",
+        "action": "OGIS facilitation",
+        "events": [
+          {
+            "date": "2005",
+            "event": "Original federal request",
+            "sourceIndex": 0
+          },
+          {
+            "date": "2009-12-10",
+            "event": "OGIS received the dispute",
+            "sourceIndex": 0
+          },
+          {
+            "date": "2010-01-13",
+            "event": "Documents released",
+            "sourceIndex": 0
+          },
+          {
+            "date": "2010-01-15",
+            "event": "OGIS closed the case",
+            "sourceIndex": 0
+          }
+        ],
+        "measure": "34 calendar days from OGIS intake to release.",
+        "unknown": "The completeness of the release is unknown.",
+        "recurrence": null,
+        "financialRecoveryUSD": null
+      }
+    },
+    {
+      "id": "fee",
+      "label": "I was charged by mistake",
+      "kind": "VA home loan funding fee",
+      "ask": "Did the money get refunded?",
+      "area": "United States · VA joint home loans",
+      "law": "a VA home loan funding fee charged despite an exemption at closing on a joint loan",
+      "result": "Refunds issued",
+      "headline": "$6,600 per veteran",
+      "detail": "in refunds issued to two veterans who were exempt at the time their joint loan closed.",
+      "fact": "The VA inspector general identified two $6,600 charges and alerted the Loan Guaranty Service. The audit records refunds on January 31 and February 27, 2025. That was 274 and 293 business days after closing, respectively.",
+      "gap": "This illustrates what the audit found. It does not establish that an individual complaint triggered the audit or predict another borrower’s eligibility or wait.",
+      "who": "VA’s Loan Guaranty Service handled the correction in this audit. VA directs borrowers to their mortgage holder or VA Regional Loan Center for a refund request.",
+      "act": "Compare the funding fee on the closing statement with the evidence of exemption and relevant dates. Use VA’s refund instructions to request a review if they conflict.",
+      "proof": "Match the dated refund entry and amount to the closing charge. Confirm that the funds or credit reached the intended recipient.",
+      "fallback": "If the mortgage holder cannot resolve it, ask the VA Regional Loan Center to trace the request. Keep the original reference and flag any remaining discrepancy.",
+      "source": [
+        [
+          "VA inspector general · example 2, p. 9",
+          "https://www.vaoig.gov/sites/default/files/reports/2025-11/vaoig-25-00824-227_final.pdf#page=16"
+        ],
+        [
+          "Audit summary · 2025",
+          "https://www.vaoig.gov/reports/audit/audit-funding-fee-refunds-veterans-using-dual-entitlement-va-joint-home-loans"
+        ]
+      ],
+      "route": [
+        [
+          "VA funding fee · Refund section",
+          "https://benefits.va.gov/homeloans/purchaseco_loan_fee.asp"
+        ]
+      ],
+      "checks": [
+        "Match the fee and exemption dates",
+        "Check the refund amount and issue date",
+        "Confirm the credit reached the intended recipient"
+      ],
+      "category": "Financial correction",
+      "related": [
+        "oversight"
+      ],
+      "history": {
+        "defectClass": "Incorrect charge",
+        "action": "Inspector general referral",
+        "events": [
+          {
+            "date": "2024-01-16",
+            "event": "Joint mortgage closed with two disputed charges",
+            "sourceIndex": 0
+          },
+          {
+            "date": "2025-01-31",
+            "event": "First refund issued",
+            "sourceIndex": 0
+          },
+          {
+            "date": "2025-02-27",
+            "event": "Second refund issued",
+            "sourceIndex": 0
+          }
+        ],
+        "measure": "274 and 293 business days from closing, as reported by the inspector general.",
+        "unknown": "The audit does not establish when each person saw the credit.",
+        "recurrence": null,
+        "financialRecoveryUSD": [
+          6600,
+          6600
+        ]
+      }
+    },
+    {
+      "id": "counts",
+      "label": "My payments were miscounted",
+      "kind": "Federal student loans",
+      "ask": "Did a one-time fix change the process?",
+      "area": "United States · Income-driven repayment",
+      "law": "an incorrect count of qualifying payments under federal student loan income-driven repayment",
+      "result": "Forgiveness rollout began",
+      "headline": "804,000 borrowers",
+      "detail": "were included in the initial forgiveness rollout after a one-time payment count revision.",
+      "fact": "GAO reports that Education began providing $39 billion in forgiveness in August 2023. GAO marked recommendation 1 in GAO-22-103720 implemented. At review, recommendation 4, covering checks requested by borrowers, was still open.",
+      "gap": "The rollout does not prove an individual balance was corrected or that a reliable verification process now exists for everyone. Do not infer a current forgiveness entitlement.",
+      "who": "The U.S. Department of Education and Federal Student Aid oversee this program. The assigned servicer is a starting point for account questions.",
+      "act": "Find the assigned servicer using StudentAid.gov. Compare the payment count to the months in question and request an explanation for any discrepancy.",
+      "proof": "Look for an updated count tied to the disputed months. Separately check any decision about forgiveness and the account balance.",
+      "fallback": "If the count remains unexplained, keep the response and check the current Federal Student Aid feedback and ombudsman process. Recheck current program rules.",
+      "source": [
+        [
+          "GAO-22-103720 · recommendations 1 and 4",
+          "https://www.gao.gov/products/gao-22-103720"
+        ]
+      ],
+      "route": [
+        [
+          "Find the loan servicer",
+          "https://studentaid.gov/manage-loans/repayment/servicers"
+        ],
+        [
+          "FSA Ombudsman",
+          "https://studentaid.gov/feedback-ombudsman"
+        ]
+      ],
+      "checks": [
+        "Match disputed months against payment history",
+        "Obtain a revised count or written explanation",
+        "Verify any balance change independently"
+      ],
+      "category": "Payment history",
+      "related": [
+        "gao"
+      ],
+      "history": {
+        "defectClass": "Payment count",
+        "action": "Audit recommendation and one-time account review",
+        "events": [
+          {
+            "date": "2022",
+            "event": "GAO recommended a review of payment counts",
+            "sourceIndex": 0
+          },
+          {
+            "date": "2023-08",
+            "event": "Education began the initial forgiveness rollout",
+            "sourceIndex": 0
+          },
+          {
+            "date": "2026-12-21",
+            "event": "Kapukai review found recommendation 4 still marked open",
+            "sourceIndex": 0
+          }
+        ],
+        "measure": "Rollout began. A request-based verification procedure remained open for review.",
+        "unknown": "Individual account outcomes and dates are unknown.",
+        "recurrence": null,
+        "financialRecoveryUSD": null
+      }
+    },
+    {
+      "id": "award",
+      "label": "They said it was fixed",
+      "kind": "Social Security award",
+      "ask": "Did the payment reach the person?",
+      "area": "U.S. Social Security · Maryland court example",
+      "law": "a Social Security award after remand in federal court in Maryland with no proof of payment",
+      "result": "Award notice received · payment unknown",
+      "headline": "392 days",
+      "detail": "between a court’s decision to return a case to the agency and the award notice.",
+      "fact": "On December 27, 2024, a Maryland federal court sent the decision back for further proceedings. A later opinion documented a January 23, 2026 award notice. These are two different events.",
+      "gap": "Neither opinion establishes when the beneficiary actually received the money. The 392 days measure time to the notice. The payment date remains unknown.",
+      "who": "The court ordered further proceedings. The Social Security Administration handled the award. The financial institution can verify an electronic deposit.",
+      "act": "Check the award notice for payment details. If a scheduled electronic payment is missing on its due date, SSA says to contact the financial institution first.",
+      "proof": "Match a dated payment trace, net amount due and recipient confirmation. Keep any deductions or offsets separate in the comparison.",
+      "fallback": "If the scheduled payment is still missing, follow SSA’s missing-payment instructions. For a dispute over the award itself, check the review instructions on the notice.",
+      "source": [
+        [
+          "GovInfo · order, pp. 9–10",
+          "https://www.govinfo.gov/content/pkg/USCOURTS-mdd-1_24-cv-00256/pdf/USCOURTS-mdd-1_24-cv-00256-0.pdf#page=9"
+        ],
+        [
+          "Later opinion · p. 2",
+          "https://www.govinfo.gov/content/pkg/USCOURTS-mdd-1_24-cv-00256/pdf/USCOURTS-mdd-1_24-cv-00256-1.pdf#page=2"
+        ]
+      ],
+      "route": [
+        [
+          "SSA missing payments",
+          "https://www.ssa.gov/faqs/en/questions/KA-02423.html"
+        ]
+      ],
+      "checks": [
+        "Read the award notice and payment terms",
+        "Match the payment date and amount after deductions",
+        "Confirm the actual deposit with the recipient"
+      ],
+      "category": "Verification of relief",
+      "related": [
+        "fjc",
+        "govinfo"
+      ],
+      "history": {
+        "defectClass": "Implementation after review",
+        "action": "Federal court remand",
+        "events": [
+          {
+            "date": "2024-01-25",
+            "event": "Petition filed for judicial review",
+            "sourceIndex": 1
+          },
+          {
+            "date": "2024-12-27",
+            "event": "Court returned the case to the agency",
+            "sourceIndex": 0
+          },
+          {
+            "date": "2026-01-23",
+            "event": "Beneficiary received an award notice",
+            "sourceIndex": 1
+          }
+        ],
+        "measure": "392 calendar days from remand to award notice.",
+        "unknown": "The actual payment date is unknown.",
+        "recurrence": null,
+        "financialRecoveryUSD": null
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "gao",
+      "name": "GAO recommendations",
+      "url": "https://www.gao.gov/about/what-gao-does/recommendations",
+      "scope": "Trace a federal audit finding to the agency asked to act and GAO’s follow-up.",
+      "limit": "GAO can close a recommendation without implementation.",
+      "cadence": "Weekly",
+      "access": "Web search",
+      "sourceNote": "Match the report number and recommendation number, then read the full status.",
+      "topic": "Oversight"
+    },
+    {
+      "id": "oversight",
+      "name": "Inspectors general · Oversight.gov",
+      "url": "https://www.oversight.gov/",
+      "scope": "Find inspector general audits, investigations and open recommendations by agency.",
+      "limit": "Absence from the open list does not establish that an agency fixed a problem.",
+      "cadence": "Weekly",
+      "access": "Web search",
+      "sourceNote": "Select Search Recommendations and match the recommendation to its audit report.",
+      "topic": "Oversight"
+    },
+    {
+      "id": "cfpb",
+      "name": "CFPB consumer complaints",
+      "url": "https://www.consumerfinance.gov/data-research/consumer-complaints/",
+      "scope": "Compare complaint issues, company response categories and timeliness.",
+      "limit": "A timely response cannot establish that the consumer received relief.",
+      "cadence": "Daily",
+      "access": "Data download",
+      "sourceNote": "Compare Company response to consumer with Timely response for the same product and period.",
+      "topic": "Complaints"
+    },
+    {
+      "id": "fjc",
+      "name": "Federal Judicial Center · Integrated Database",
+      "url": "https://www.fjc.gov/research/idb",
+      "scope": "Compare federal case filings, dispositions and time to termination within a case type.",
+      "limit": "A case disposition alone cannot establish payment, release or compliance with an order.",
+      "cadence": "Quarterly",
+      "access": "Data download",
+      "sourceNote": "Use the codebook for the case type and year to interpret the disposition.",
+      "topic": "Courts"
+    },
+    {
+      "id": "doj",
+      "name": "DOJ · False Claims Act",
+      "url": "https://www.justice.gov/civil/false-claims-act",
+      "scope": "Compare federal fraud settlements and judgments by fiscal year and whistleblower involvement.",
+      "limit": "Annual totals combine different cases and cannot establish a filer’s odds of recovery.",
+      "cadence": "Annual",
+      "access": "PDF tables",
+      "sourceNote": "Open Fraud Recovery Statistics and check the fiscal year and qui tam columns.",
+      "topic": "Oversight"
+    },
+    {
+      "id": "osc",
+      "name": "Office of Special Counsel · OSC",
+      "url": "https://osc.gov/resources/reports/",
+      "scope": "Review annual reports on federal workplace complaints, disclosures and corrective actions.",
+      "limit": "Published totals do not show what happened to every person who reported a problem.",
+      "cadence": "Annual",
+      "access": "Annual reports",
+      "sourceNote": "In the report to Congress, separate prohibited personnel practices from whistleblower disclosures.",
+      "topic": "Oversight"
+    },
+    {
+      "id": "foia",
+      "name": "FOIA.gov · Federal records requests",
+      "url": "https://www.foia.gov/data.html",
+      "scope": "Compare federal agencies’ response times, denials, appeals and pending requests.",
+      "limit": "Counts of closed requests do not show which records reached a particular requester.",
+      "cadence": "Quarterly",
+      "access": "Data tables",
+      "sourceNote": "Choose the agency and fiscal year, then compare requests with appeals separately.",
+      "topic": "Complaints"
+    },
+    {
+      "id": "regulations",
+      "name": "Regulations.gov · Public comments",
+      "url": "https://www.regulations.gov/",
+      "scope": "Find published public comments and supporting material for a federal rulemaking.",
+      "limit": "Comment counts cannot show which arguments changed the final rule.",
+      "cadence": "Daily",
+      "access": "Web search",
+      "sourceNote": "Match the docket ID and proposal, then compare the final rule’s response to comments.",
+      "topic": "Laws and rules"
+    },
+    {
+      "id": "register",
+      "name": "Federal Register · Rules and notices",
+      "url": "https://www.federalregister.gov/documents/search",
+      "scope": "Compare proposed and final federal rules, agency explanations and effective dates.",
+      "limit": "Publication alone cannot show whether an agency put a rule into practice.",
+      "cadence": "Daily",
+      "access": "Web search",
+      "sourceNote": "Match the regulation identifier number and confirm the official edition on GovInfo.",
+      "topic": "Laws and rules"
+    },
+    {
+      "id": "congress",
+      "name": "Congress.gov · Legislation",
+      "url": "https://www.congress.gov/",
+      "scope": "Trace a federal bill through amendments, votes and any enactment.",
+      "limit": "Introducing a bill or passing one chamber does not make it law.",
+      "cadence": "Daily",
+      "access": "Web search",
+      "sourceNote": "Match the Congress and bill number, then check Actions and any public law number.",
+      "topic": "Laws and rules"
+    },
+    {
+      "id": "spending",
+      "name": "USAspending · Federal awards",
+      "url": "https://www.usaspending.gov/search",
+      "scope": "Trace federal awards and transactions by funding agency, recipient and fiscal year.",
+      "limit": "A funding obligation cannot confirm payment or delivery of a service.",
+      "cadence": "Quarterly",
+      "access": "Web search",
+      "sourceNote": "Match the award ID and distinguish obligations from outlays.",
+      "topic": "Records and funding"
+    },
+    {
+      "id": "eeoc",
+      "name": "EEOC · Employment discrimination",
+      "url": "https://www.eeoc.gov/data/enforcement-and-litigation-statistics-0",
+      "scope": "Compare discrimination charges, resolution types and reported benefits by year.",
+      "limit": "Charges received and cases resolved in one year can concern different groups.",
+      "cadence": "Annual",
+      "access": "Data download",
+      "sourceNote": "Open table E1c for charge receipts and resolutions by type.",
+      "topic": "Complaints"
+    },
+    {
+      "id": "judiciary",
+      "name": "U.S. Courts · Judicial Business",
+      "url": "https://www.uscourts.gov/data-news/reports/statistical-reports/judicial-business-united-states-courts",
+      "scope": "Review annual federal caseloads and how courts handled complaints against judges.",
+      "limit": "A conduct complaint outcome does not establish a change in the underlying case.",
+      "cadence": "Annual",
+      "access": "Annual reports",
+      "sourceNote": "Choose a year, then look for Complaints Against Judges and its tables.",
+      "topic": "Courts"
+    },
+    {
+      "id": "archives",
+      "name": "National Archives Catalog",
+      "url": "https://catalog.archives.gov/",
+      "scope": "Locate historical federal records and identify their creators and archival series.",
+      "limit": "A catalog entry may describe records that have no online copy.",
+      "cadence": "Quarterly",
+      "access": "Web search",
+      "sourceNote": "Record the National Archives Identifier and check the date range and access conditions.",
+      "topic": "Records and funding"
+    },
+    {
+      "id": "govinfo",
+      "name": "GovInfo · Government publications",
+      "url": "https://www.govinfo.gov/browse-a-z",
+      "scope": "Find published laws, federal regulations, congressional material and selected court opinions.",
+      "limit": "Coverage varies by collection and a published order cannot confirm compliance.",
+      "cadence": "Daily",
+      "access": "Browse collections",
+      "sourceNote": "Check the collection, package ID, publication date and PDF edition.",
+      "topic": "Records and funding"
+    }
+  ],
+  "regions": [
+    {
+      "name": "Alabama",
+      "code": "AL",
+      "agency": "https://www.usa.gov/states/alabama",
+      "legislature": "https://alison.legislature.state.al.us/"
+    },
+    {
+      "name": "Alaska",
+      "code": "AK",
+      "agency": "https://www.usa.gov/states/alaska",
+      "legislature": "https://akleg.gov/"
+    },
+    {
+      "name": "Arizona",
+      "code": "AZ",
+      "agency": "https://www.usa.gov/states/arizona",
+      "legislature": "https://www.azleg.gov/"
+    },
+    {
+      "name": "Arkansas",
+      "code": "AR",
+      "agency": "https://www.usa.gov/states/arkansas",
+      "legislature": "https://www.arkleg.state.ar.us/"
+    },
+    {
+      "name": "California",
+      "code": "CA",
+      "agency": "https://www.usa.gov/states/california",
+      "legislature": "https://leginfo.legislature.ca.gov/"
+    },
+    {
+      "name": "Colorado",
+      "code": "CO",
+      "agency": "https://www.usa.gov/states/colorado",
+      "legislature": "https://leg.colorado.gov/"
+    },
+    {
+      "name": "Connecticut",
+      "code": "CT",
+      "agency": "https://www.usa.gov/states/connecticut",
+      "legislature": "https://www.cga.ct.gov/"
+    },
+    {
+      "name": "Delaware",
+      "code": "DE",
+      "agency": "https://www.usa.gov/states/delaware",
+      "legislature": "https://legis.delaware.gov/"
+    },
+    {
+      "name": "District of Columbia",
+      "code": "DC",
+      "agency": "https://www.usa.gov/states/district-of-columbia",
+      "legislature": "https://dccouncil.gov/"
+    },
+    {
+      "name": "Florida",
+      "code": "FL",
+      "agency": "https://www.usa.gov/states/florida",
+      "legislature": "https://www.leg.state.fl.us/"
+    },
+    {
+      "name": "Georgia",
+      "code": "GA",
+      "agency": "https://www.usa.gov/states/georgia",
+      "legislature": "https://www.legis.ga.gov/"
+    },
+    {
+      "name": "Hawaii",
+      "code": "HI",
+      "agency": "https://www.usa.gov/states/hawaii",
+      "legislature": "https://www.capitol.hawaii.gov/"
+    },
+    {
+      "name": "Idaho",
+      "code": "ID",
+      "agency": "https://www.usa.gov/states/idaho",
+      "legislature": "https://legislature.idaho.gov/"
+    },
+    {
+      "name": "Illinois",
+      "code": "IL",
+      "agency": "https://www.usa.gov/states/illinois",
+      "legislature": "https://www.ilga.gov/"
+    },
+    {
+      "name": "Indiana",
+      "code": "IN",
+      "agency": "https://www.usa.gov/states/indiana",
+      "legislature": "https://iga.in.gov/"
+    },
+    {
+      "name": "Iowa",
+      "code": "IA",
+      "agency": "https://www.usa.gov/states/iowa",
+      "legislature": "https://www.legis.iowa.gov/"
+    },
+    {
+      "name": "Kansas",
+      "code": "KS",
+      "agency": "https://www.usa.gov/states/kansas",
+      "legislature": "https://www.kslegislature.gov/li/"
+    },
+    {
+      "name": "Kentucky",
+      "code": "KY",
+      "agency": "https://www.usa.gov/states/kentucky",
+      "legislature": "https://legislature.ky.gov/pages/index.aspx"
+    },
+    {
+      "name": "Louisiana",
+      "code": "LA",
+      "agency": "https://www.usa.gov/states/louisiana",
+      "legislature": "https://legis.la.gov/legis/home.aspx"
+    },
+    {
+      "name": "Maine",
+      "code": "ME",
+      "agency": "https://www.usa.gov/states/maine",
+      "legislature": "https://legislature.maine.gov/"
+    },
+    {
+      "name": "Maryland",
+      "code": "MD",
+      "agency": "https://www.usa.gov/states/maryland",
+      "legislature": "https://mgaleg.maryland.gov/mgawebsite/"
+    },
+    {
+      "name": "Massachusetts",
+      "code": "MA",
+      "agency": "https://www.usa.gov/states/massachusetts",
+      "legislature": "https://malegislature.gov/"
+    },
+    {
+      "name": "Michigan",
+      "code": "MI",
+      "agency": "https://www.usa.gov/states/michigan",
+      "legislature": "https://www.legislature.mi.gov/"
+    },
+    {
+      "name": "Minnesota",
+      "code": "MN",
+      "agency": "https://www.usa.gov/states/minnesota",
+      "legislature": "https://www.leg.mn.gov/"
+    },
+    {
+      "name": "Mississippi",
+      "code": "MS",
+      "agency": "https://www.usa.gov/states/mississippi",
+      "legislature": "https://www.legislature.ms.gov/"
+    },
+    {
+      "name": "Missouri",
+      "code": "MO",
+      "agency": "https://www.usa.gov/states/missouri",
+      "legislature": "https://www.senate.mo.gov/"
+    },
+    {
+      "name": "Montana",
+      "code": "MT",
+      "agency": "https://www.usa.gov/states/montana",
+      "legislature": "https://www.legmt.gov/"
+    },
+    {
+      "name": "Nebraska",
+      "code": "NE",
+      "agency": "https://www.usa.gov/states/nebraska",
+      "legislature": "https://nebraskalegislature.gov/"
+    },
+    {
+      "name": "Nevada",
+      "code": "NV",
+      "agency": "https://www.usa.gov/states/nevada",
+      "legislature": "https://www.leg.state.nv.us/"
+    },
+    {
+      "name": "New Hampshire",
+      "code": "NH",
+      "agency": "https://www.usa.gov/states/new-hampshire",
+      "legislature": "https://gc.nh.gov/"
+    },
+    {
+      "name": "New Jersey",
+      "code": "NJ",
+      "agency": "https://www.usa.gov/states/new-jersey",
+      "legislature": "https://www.njleg.gov/"
+    },
+    {
+      "name": "New Mexico",
+      "code": "NM",
+      "agency": "https://www.usa.gov/states/new-mexico",
+      "legislature": "https://www.nmlegis.gov/"
+    },
+    {
+      "name": "New York",
+      "code": "NY",
+      "agency": "https://www.usa.gov/states/new-york",
+      "legislature": "https://www.nysenate.gov/legislation"
+    },
+    {
+      "name": "North Carolina",
+      "code": "NC",
+      "agency": "https://www.usa.gov/states/north-carolina",
+      "legislature": "https://www.ncleg.gov/"
+    },
+    {
+      "name": "North Dakota",
+      "code": "ND",
+      "agency": "https://www.usa.gov/states/north-dakota",
+      "legislature": "https://ndlegis.gov/"
+    },
+    {
+      "name": "Ohio",
+      "code": "OH",
+      "agency": "https://www.usa.gov/states/ohio",
+      "legislature": "https://www.legislature.ohio.gov/"
+    },
+    {
+      "name": "Oklahoma",
+      "code": "OK",
+      "agency": "https://www.usa.gov/states/oklahoma",
+      "legislature": "https://www.oklegislature.gov/"
+    },
+    {
+      "name": "Oregon",
+      "code": "OR",
+      "agency": "https://www.usa.gov/states/oregon",
+      "legislature": "https://www.oregonlegislature.gov/Pages/default.aspx"
+    },
+    {
+      "name": "Pennsylvania",
+      "code": "PA",
+      "agency": "https://www.usa.gov/states/pennsylvania",
+      "legislature": "https://www.palegis.us/"
+    },
+    {
+      "name": "Rhode Island",
+      "code": "RI",
+      "agency": "https://www.usa.gov/states/rhode-island",
+      "legislature": "https://www.rilegislature.gov/"
+    },
+    {
+      "name": "South Carolina",
+      "code": "SC",
+      "agency": "https://www.usa.gov/states/south-carolina",
+      "legislature": "https://www.scstatehouse.gov/"
+    },
+    {
+      "name": "South Dakota",
+      "code": "SD",
+      "agency": "https://www.usa.gov/states/south-dakota",
+      "legislature": "https://sdlegislature.gov/"
+    },
+    {
+      "name": "Tennessee",
+      "code": "TN",
+      "agency": "https://www.usa.gov/states/tennessee",
+      "legislature": "https://www.capitol.tn.gov/"
+    },
+    {
+      "name": "Texas",
+      "code": "TX",
+      "agency": "https://www.usa.gov/states/texas",
+      "legislature": "https://capitol.texas.gov/"
+    },
+    {
+      "name": "Utah",
+      "code": "UT",
+      "agency": "https://www.usa.gov/states/utah",
+      "legislature": "https://le.utah.gov/"
+    },
+    {
+      "name": "Vermont",
+      "code": "VT",
+      "agency": "https://www.usa.gov/states/vermont",
+      "legislature": "https://legislature.vermont.gov/"
+    },
+    {
+      "name": "Virginia",
+      "code": "VA",
+      "agency": "https://www.usa.gov/states/virginia",
+      "legislature": "https://vga.virginia.gov/"
+    },
+    {
+      "name": "Washington",
+      "code": "WA",
+      "agency": "https://www.usa.gov/states/washington",
+      "legislature": "https://leg.wa.gov/"
+    },
+    {
+      "name": "West Virginia",
+      "code": "WV",
+      "agency": "https://www.usa.gov/states/west-virginia",
+      "legislature": "https://home.wvlegislature.gov/"
+    },
+    {
+      "name": "Wisconsin",
+      "code": "WI",
+      "agency": "https://www.usa.gov/states/wisconsin",
+      "legislature": "https://legis.wisconsin.gov/"
+    },
+    {
+      "name": "Wyoming",
+      "code": "WY",
+      "agency": "https://www.usa.gov/states/wyoming",
+      "legislature": "https://wyoleg.gov/"
+    }
+  ]
+}

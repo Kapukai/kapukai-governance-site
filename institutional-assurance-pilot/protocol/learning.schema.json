@@ -1,0 +1,15 @@
+{
+  "$schema":"https://json-schema.org/draft/2020-12/schema",
+  "$id":"urn:kapukai:learning:v0.1",
+  "title":"Future separate minimized learning store (not deployed)",
+  "type":"object","additionalProperties":false,
+  "required":["contribution_id","authorization_id","consent_version","metric","value","expires_at"],
+  "properties":{
+    "contribution_id":{"type":"string","format":"uuid"},
+    "authorization_id":{"type":"string","format":"uuid"},
+    "consent_version":{"type":"string","minLength":1},
+    "metric":{"enum":["page_coverage","classification_accuracy","ocr_correction_count"]},
+    "value":{"type":"number","minimum":0},
+    "expires_at":{"type":"string","format":"date-time"}
+  }
+}

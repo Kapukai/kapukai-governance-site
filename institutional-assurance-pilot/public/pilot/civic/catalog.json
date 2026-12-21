@@ -1,0 +1,74 @@
+[
+  {
+    "id": "federal-accountability-correction",
+    "scope": "federal",
+    "title": "Public Decision Accountability and Correction Act",
+    "summary": "See the authority, evidence and reasons for a consequential administrative action. Seek enforcement of the draft's specified duties through its proposed review provisions.",
+    "version": "Discussion draft · 10 September 2026",
+    "sourceLocator": "Physical pages 161–173; sections 1–32",
+    "url": "https://kapukai.org/bills/assets/civic/documents/federal-accountability-correction.html"
+  },
+  {
+    "id": "state-accountability-correction",
+    "scope": "state",
+    "title": "Model State Public Decision Accountability and Correction Act",
+    "summary": "Understand the authority, evidence and reasons for covered state and local administrative action. Challenge failures to perform the draft's express duties.",
+    "version": "Discussion draft · 10 September 2026",
+    "sourceLocator": "Physical pages 180–184; sections 1–14",
+    "url": "https://kapukai.org/bills/assets/civic/documents/state-accountability-correction.html"
+  },
+  {
+    "id": "federal-right-to-query",
+    "scope": "federal",
+    "title": "Right to Query and Public Decision Interface Act",
+    "summary": "Find the responsible system and obtain records and understandable reasons. Track correction through recipients and receive independently assessed safeguards for consequential systems.",
+    "version": "Model text in the expanded illustrated September 2026 edition; research date September 22, 2026",
+    "sourceLocator": "Physical pages 72–97; sections 1–33",
+    "url": "https://kapukai.org/bills/assets/civic/documents/federal-right-to-query.html"
+  },
+  {
+    "id": "state-right-to-query",
+    "scope": "state",
+    "title": "State Right to Query Act",
+    "summary": "Obtain releasable records, explanations, receipts and correction status through free accessible channels. Inspect system safeguards, accountable offices and protected aggregate performance reports.",
+    "version": "Companion model in the expanded illustrated September 2026 edition; research date September 22, 2026",
+    "sourceLocator": "Physical pages 98–105; sections 1–11; exact short title in section 1(a)",
+    "url": "https://kapukai.org/bills/assets/civic/documents/state-right-to-query.html"
+  },
+  {
+    "id": "public-systems-assurance-correction",
+    "scope": "federal",
+    "title": "Public Systems Assurance and Correction Act",
+    "summary": "A published route to request independent technical examination of covered systems. Review of the assurance office's own findings, funding, conflicts and performance.",
+    "version": "PSA L01 · Federal legislative discussion draft 0.1",
+    "sourceLocator": "Sections 1–13",
+    "url": "https://kapukai.org/bills/assets/civic/documents/public-systems-assurance-correction.html"
+  },
+  {
+    "id": "michigan-decision-integrity",
+    "scope": "state",
+    "title": "Michigan Child and Family Decision Integrity and Effective Correction Act",
+    "summary": "Require evidence-linked agency decisions, usable correction routes and verified downstream remedy.",
+    "version": "Kapukai legislative drafting candidate v0.2 · 7 November 2026",
+    "sourceLocator": "Original AI-assisted draft; ACA source commit 530f994; Michigan review layout; LSB form approval pending. See drafting memorandum and full-section companion candidates.",
+    "url": "https://kapukai.org/bills/assets/civic/documents/michigan-decision-integrity.html"
+  },
+  {
+    "id": "michigan-independent-technical-assistance",
+    "scope": "state",
+    "title": "Michigan Independent Public Engineering and Technical Assistance Act",
+    "summary": "Give affected people independent technical assistance and a role in designing publicly funded research and tools.",
+    "version": "Kapukai legislative drafting candidate v0.2 · 7 November 2026",
+    "sourceLocator": "Original AI-assisted draft; ACA source commit 530f994; Michigan review layout; LSB form approval pending. See drafting memorandum and full-section companion candidates.",
+    "url": "https://kapukai.org/bills/assets/civic/documents/michigan-independent-technical-assistance.html"
+  },
+  {
+    "id": "michigan-funding-traceability",
+    "scope": "state",
+    "title": "Michigan Child Welfare Funding Traceability and Independent Remedy Capacity Act",
+    "summary": "Trace covered public funds through every recipient and protect independent review funding.",
+    "version": "Kapukai legislative drafting candidate v0.2 · 7 November 2026",
+    "sourceLocator": "Original AI-assisted draft; ACA source commit 530f994; Michigan review layout; LSB form approval pending. See drafting memorandum and full-section companion candidates.",
+    "url": "https://kapukai.org/bills/assets/civic/documents/michigan-funding-traceability.html"
+  }
+]

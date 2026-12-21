@@ -1,0 +1,12 @@
+KAPUKAI — DRAFT DATA CONTRIBUTION AGREEMENT • v0.1
+December 21, 2026 | For legal review; no operative contribution or license in this pilot.
+
+Voluntary participation: The pilot provides the same free features whether you opt in, decline, or withdraw. The optional learning preference records interest in a future program in this tab only. It does not authorize actual submission, training, retention, publication, sale or transfer and does not grant Kapukai any rights in your records.
+
+Proposed future program: With a separate affirmative consent specific to the data and purposes, Kapukai may use properly authorized and reviewed contributions to measure extraction quality, test defect classifications and improve review workflows. Prefer synthetic examples, aggregate error metrics and non-identifying corrections. Any proposed model training, sharing with a vendor or publication requires a separately specified scope, rights and safeguards. Raw evidence, third-party personal information, sealed materials, privileged records and child data must not enter the learning store without independently established lawful authority and a reviewed program.
+
+Ownership and license: Contributors retain their rights. Counsel must define a narrow, nonexclusive, purpose-bound license for approved contributions, applicable rights and third-party authorization. No blanket ownership transfer, perpetual unrestricted license or requirement to waive privacy rights.
+
+Withdrawal: Future intake must stop promptly upon withdrawal; queued contributions must be quarantined and deleted or otherwise handled under approved retention/legal requirements. Explain any limits on deleting prior aggregate analyses or already-trained models before granting permission; do not promise capabilities not implemented. No past contribution is permitted by the current pilot preference.
+
+Release conditions: Separate evidence and learning systems, explicit verified authorization, retention/deletion processes, auditability, approved data minimization and legal review, followed by founder approval. Define controller and contributor roles, contact, legal basis, age/authority eligibility, remedies and cross-border restrictions before activation.

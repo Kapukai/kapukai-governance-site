@@ -1,0 +1,434 @@
+[
+  {
+    "file": "pilot/apple-touch-icon.png",
+    "size": 3552,
+    "sha": "a7c765f2e08aff361cbe7f2f50f4cfa75633002c",
+    "sha256": "5d51bf02272cccae975db5048c50bba49f53127864fe9138c82e79e036f2af04"
+  },
+  {
+    "file": "pilot/civic/catalog.json",
+    "size": 4867,
+    "sha": "451f04ba242490f2c464715e0027d8e7208feaf6",
+    "sha256": "90ce53839a1b5d32563a602c6c9f2735088ff391876d345dc46198b888197f23"
+  },
+  {
+    "file": "pilot/civic/inbox.css",
+    "size": 9253,
+    "sha": "4aaeca46be76741a75faecdd5055a70d704847d2",
+    "sha256": "2ac8c58f71594896d1d46bcfb842a084abe48994923a3647f4a65dcc0b7f4a6a"
+  },
+  {
+    "file": "pilot/civic/inbox.js",
+    "size": 22597,
+    "sha": "c47f1f34a5fa093158b8444b8ba5f86a47f715aa",
+    "sha256": "330e95993d2e380317f8e26668be346681517ddeb87df6e7b83e5cc4c01f577f"
+  },
+  {
+    "file": "pilot/civic/mail.css",
+    "size": 3146,
+    "sha": "72dbb12e6166f9fcb26d11a6050882a5819dc52c",
+    "sha256": "dbb5e83a0e1e55d634f597a18b1acd35a100bda81c64aa05ed2c05311764d4d6"
+  },
+  {
+    "file": "pilot/civic/mail.js",
+    "size": 3307,
+    "sha": "c880e05f527b1976f390aa071532ae9051774935",
+    "sha256": "29ab906183c065580b227761adfdc315f4121654460521b639e5ab832dd5331d"
+  },
+  {
+    "file": "pilot/civic/routing.js",
+    "size": 3226,
+    "sha": "5fae5ecb4c24b9c03eb78bb6f7b5d14d5b402754",
+    "sha256": "c56794eb7f68b9195b60425691f537ba401f51c13d02af3698b5e534086efa16"
+  },
+  {
+    "file": "pilot/civic/senate.json",
+    "size": 12400,
+    "sha": "9783648f2f610509a286922cd13a167bbb6c40c4",
+    "sha256": "57a36f249c247d1606c41341ef1863930e6a01e444d90df8ec94e2a146f4dd42"
+  },
+  {
+    "file": "pilot/civic/states.json",
+    "size": 31364,
+    "sha": "4057300ef4555502b853020f905bb7f00275ed78",
+    "sha256": "020217b320ebb608595ca6002201426d65b64e9dcb9888efadc75cfd2fb7322a"
+  },
+  {
+    "file": "pilot/correspondence/index.html",
+    "size": 6124,
+    "sha": "1af2ec96e635d7a9a5699898dd14d07094d41153",
+    "sha256": "8099f0f9c923508fcf326847db53cb4c538bbc870141e56ec330f51a28eb04f9"
+  },
+  {
+    "file": "pilot/evidence/PDFJS-LICENSE.txt",
+    "size": 10174,
+    "sha": "598f87f072f66e2269dd6919292b2934dbb20492",
+    "sha256": "0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594"
+  },
+  {
+    "file": "pilot/evidence/examples/ledger.pdf",
+    "size": 1690,
+    "sha": "483e3b1d9825a8cb71d6b442b619a36bb206d4af",
+    "sha256": "c535b2e8923739bff7dc4a29e22464b257dd66ef178eb01ce8d742cf61603737"
+  },
+  {
+    "file": "pilot/evidence/examples/notice.pdf",
+    "size": 1690,
+    "sha": "87c560f2b0a64361fb61ceb13126779fcf34190d",
+    "sha256": "0b6e599c6a432eb5a09845cba0e5a43d773003fa73e061ae6d394208668b9eb0"
+  },
+  {
+    "file": "pilot/evidence/examples/receipt.pdf",
+    "size": 1665,
+    "sha": "3544a2f958021615654a5e3defb85cd0620b982f",
+    "sha256": "13bbc34ff11c2b7952386c9e182f5ec533405602d0bd767de23985372e23a800"
+  },
+  {
+    "file": "pilot/evidence/examples/return.pdf",
+    "size": 1946,
+    "sha": "0ecf861608c12bbd02974c09f885c2e3a53f8ba2",
+    "sha256": "3456ff4e363ae6ffcee08cc23a2102d861ada35f398286374e7c744ddb9875ba"
+  },
+  {
+    "file": "pilot/evidence/examples/separate.png",
+    "size": 36227,
+    "sha": "00a58df083575aceb4d528cfd7c974bd64404112",
+    "sha256": "f78f85d57f3f0d7080f2b9b7decdfbac8fa56f88e2857fe04c8daea119424752"
+  },
+  {
+    "file": "pilot/evidence/examples/statement.pdf",
+    "size": 36309,
+    "sha": "4383c127596c58bd79427264ee80c1554a0da360",
+    "sha256": "4019d826e0a9cae4b61878af44b8c9bf9d97af006e5a8bb9cb281ed1473dd20b"
+  },
+  {
+    "file": "pilot/evidence/examples/transfer.pdf",
+    "size": 1672,
+    "sha": "51c9d54b4d91545eba67458b53b9d236e1033765",
+    "sha256": "6a07a5578bef3d56fb04560a701731b32abeae4fcc529ff4042f0fdd6a1b8ab5"
+  },
+  {
+    "file": "pilot/evidence/fictional-audio.json",
+    "size": 1080,
+    "sha": "4b17df38d028ca1520812e05b809b7a595ec9dcb",
+    "sha256": "e099c41db4e1706a61bfba82781a43a64253dcf4f1354a094ce548d7563f1748"
+  },
+  {
+    "file": "pilot/evidence/formats.js",
+    "size": 11221,
+    "sha": "cf9f67958ba66d56c97705598dbfe7954195c399",
+    "sha256": "0add1c3274db4f140f48f398ba967189ab648a7dc98204c9270d2fd6bc45d753"
+  },
+  {
+    "file": "pilot/evidence/index.html",
+    "size": 12241,
+    "sha": "e52bd5e41ffc5bdbb330a4ab9290bbaac498599d",
+    "sha256": "008a63b44ea6c80c2edb4b3f84254de3bba196ac1d161caa6e2af414ea5a31f1"
+  },
+  {
+    "file": "pilot/evidence/matrix-consent.js",
+    "size": 2193,
+    "sha": "66758b22a03572cd2890921b289f4b5cafa28971",
+    "sha256": "5cf16859f3e348737e0f134efa37d5e0428ca13a6f7640fd02ce8eac6e7699b4"
+  },
+  {
+    "file": "pilot/evidence/matrix-contribution.txt",
+    "size": 2228,
+    "sha": "568cc7939c7aa0a08bdcfb13a5aca593d795a021",
+    "sha256": "48a61d0cad310655db5d27e5e51c874889d5bc68fe08c7d3b51b20d617a80320"
+  },
+  {
+    "file": "pilot/evidence/matrix-core.js",
+    "size": 11834,
+    "sha": "9d257ef7d2a705fe69d75de5ea5bd4e8126feb8e",
+    "sha256": "f6424639f8109c0d689f54656242e4d2f72b0f8f64c6ae7e8ef77d52c7c6bebd"
+  },
+  {
+    "file": "pilot/evidence/matrix-guide.json",
+    "size": 2195,
+    "sha": "a0b0ed941163007286ebd372adc02ef7a4c7ea6c",
+    "sha256": "0222d8f1bd544a1c4418399c9e14cc4d9d1ee36187be2e59b5ba7c77701bc8cc"
+  },
+  {
+    "file": "pilot/evidence/matrix-local.js",
+    "size": 3181,
+    "sha": "2b56fd03c8c5e710dbe8382ffccb906e0cbc0900",
+    "sha256": "6c7e69bbc886034142fcf9a01fff2813bcfcddfa4ac363b11065080dc31429aa"
+  },
+  {
+    "file": "pilot/evidence/matrix-model.js",
+    "size": 29478,
+    "sha": "3375d6cd958487d5907616242ab2f04a16f57d58",
+    "sha256": "5799f8ac759ee740ae657a7487d90fb41a45db724017a1c0faf6ea71b21dfa1d"
+  },
+  {
+    "file": "pilot/evidence/matrix-pdf-compat.js",
+    "size": 1810,
+    "sha": "cf3e0411eb442de28f60575f95d1f1bffd40edcc",
+    "sha256": "6c691b1eb7a06f4ec1df58d2a2020aace18816661696ea66f890e6f49329e6b1"
+  },
+  {
+    "file": "pilot/evidence/matrix-pdf-worker.js",
+    "size": 182,
+    "sha": "4126e19f7e7a5abbde29dc37a248db16963c3859",
+    "sha256": "b9738d1ad16116660e574891adee5132660746f06ae37158d290ec8b5a7fdb7d"
+  },
+  {
+    "file": "pilot/evidence/matrix-privacy.txt",
+    "size": 2155,
+    "sha": "a029b97b4c4880cd56a0542c41dbf06094ed61e8",
+    "sha256": "fb0900e5653877665b283aed88392eb004a4c603cc37c59364529cca6ed47657"
+  },
+  {
+    "file": "pilot/evidence/matrix-read.js",
+    "size": 17511,
+    "sha": "e93564f2d139fafdcff771d6b0a264cd486bd07c",
+    "sha256": "2ae0bb074beed42abce1141416d89cab3d17663602c821b0e9053950a39d48a3"
+  },
+  {
+    "file": "pilot/evidence/matrix-review.js",
+    "size": 6958,
+    "sha": "1026c0327079da54dee0e028a548265b7cb7cf3f",
+    "sha256": "cd8212fe8bdc4098158388efad2b556b0bdef59928fc3cce3a6abf705fe79dc9"
+  },
+  {
+    "file": "pilot/evidence/matrix-session.js",
+    "size": 6860,
+    "sha": "31a523d7785d75756e32df996b11839df31f9756",
+    "sha256": "1e650c9051a36cc358b4a298f6842044ebb3e82e921244da7f3d302f7b08f4c7"
+  },
+  {
+    "file": "pilot/evidence/matrix-terms.txt",
+    "size": 1823,
+    "sha": "f26218ae2dda1bfc419d3bbc1186b7de51af33ae",
+    "sha256": "0c42d16f39bfadd41323d46bc747e9888b258e737e51af29cc53d316a344c33d"
+  },
+  {
+    "file": "pilot/evidence/matrix.css",
+    "size": 12113,
+    "sha": "dc361476f0b74857c072206046e6f555e4f28167",
+    "sha256": "4273e632a1f750a1a3c0814401a9c17eddb81cfa38106378e972f8a110925802"
+  },
+  {
+    "file": "pilot/evidence/matrix.js",
+    "size": 47861,
+    "sha": "a2f487526b20567507a5d41dd86c168d91b08065",
+    "sha256": "83469d2e3e06539a237f8e39b841c89da0051179fc18f8b5b173326c068dc8d3"
+  },
+  {
+    "file": "pilot/evidence/ocr/NOTICE.txt",
+    "size": 91102,
+    "sha": "2e4309281b4320bd4852a7edcef8191be84c3c76",
+    "sha256": "06ac8c1ebc1bc0bffff1413aaddbd4e2aa7f8481fe2ab548ad91f4714440a0e2"
+  },
+  {
+    "file": "pilot/evidence/ocr/eng.traineddata",
+    "size": 4113088,
+    "sha": "31abd495e0f719db4f524c447e9d855124a0b0d6",
+    "sha256": "7d4322bd2a7749724879683fc3912cb542f19906c83bcc1a52132556427170b2"
+  },
+  {
+    "file": "pilot/evidence/ocr/ocr.js",
+    "size": 4492,
+    "sha": "52e4966612576ad3c42b439439b60c78d91bc1fd",
+    "sha256": "7c115ae486939e981a61651ecc4bda3a240139924ab330c76cc757462583cb01"
+  },
+  {
+    "file": "pilot/evidence/ocr/tesseract-core-lstm.js",
+    "size": 89261,
+    "sha": "a3046ca0d8571c4b27460a5fd1392e321d35576b",
+    "sha256": "6510efc4e8b45c5465df30679b9911ffe0071cd2ee982fa064e6f5136ef2de85"
+  },
+  {
+    "file": "pilot/evidence/ocr/tesseract-core-lstm.wasm",
+    "size": 2855361,
+    "sha": "71ac12f4138748c1c0d3e066b1760351bcffe933",
+    "sha256": "66b17df6e20c5329a17ffa9c202a47eaa3e32500b253d4c7f38e7f2bc01457c3"
+  },
+  {
+    "file": "pilot/evidence/ocr/worker.min.js",
+    "size": 111307,
+    "sha": "fcdfc690d75dfa8d3e121b0b35b463f7dcabfc38",
+    "sha256": "576b7df7e3393e137e51849357c9adb53fe7ac1bb69bfa06cf3d61520f182c6d"
+  },
+  {
+    "file": "pilot/evidence/ocr/worker.min.js.LICENSE.txt",
+    "size": 466,
+    "sha": "56a8fb60f16f41ec1856c30fdff486d07394f3f3",
+    "sha256": "45f54171aeaa1d10c0c1a66f374b7bba1f02472b1487fbe892eec04f840002ac"
+  },
+  {
+    "file": "pilot/evidence/pdf.min.js",
+    "size": 430304,
+    "sha": "53a06614a73f50bb0ef4495fb0a74f7de3c01a28",
+    "sha256": "2221020ea508479dcc1221f36f2731656339230097c69ba1f78802832c0ad685"
+  },
+  {
+    "file": "pilot/evidence/pdf.worker.min.js",
+    "size": 1244253,
+    "sha": "1e563fb9747b3c3b967748ec0dab0aa09cd2dd56",
+    "sha256": "51a2fd1ea47f1a9b0814e65e0c336c739c54957795ee774e8f93cb81e8028dd1"
+  },
+  {
+    "file": "pilot/evidence/sample.mp3",
+    "size": 476204,
+    "sha": "3417c4b72666be6cc64179ebe6015b2ac67d20fa",
+    "sha256": "528216d91c5d97f6f81df934e73ec80f1e183c843361c9a659851eee08c73821"
+  },
+  {
+    "file": "pilot/favicon-192.png",
+    "size": 3066,
+    "sha": "d1b360176dea9745ea39c2de62009ef133faee95",
+    "sha256": "c9bf8422b5d2bcf728378a3978ead83e9d180fcfc94c70a728964d09fba295ca"
+  },
+  {
+    "file": "pilot/favicon-32.png",
+    "size": 598,
+    "sha": "f1bf1cb9aad98915063550741b94cab768cca45a",
+    "sha256": "dd4ff3a2b03250ccce65571e2275a3201610782da5fff198fd2d1b416270046a"
+  },
+  {
+    "file": "pilot/favicon-512.png",
+    "size": 8908,
+    "sha": "638444ac5009f27b3b71f821d6d2b312885834db",
+    "sha256": "8bfdfa7f81fd33291c2f98632e18bb5b5ab672de7c5455c7e0242bc2d74af7b5"
+  },
+  {
+    "file": "pilot/favicon-96.png",
+    "size": 2065,
+    "sha": "047d21271dcd8b3b355f03c4b46701f715a1d86d",
+    "sha256": "ea85a399563f91754b3e872bd01c0141f7b0b706b8a6e5e07fe219a2239b53cf"
+  },
+  {
+    "file": "pilot/favicon.ico",
+    "size": 32038,
+    "sha": "cbfab3842d41644308421f8ffbd6e6391ed83aa3",
+    "sha256": "152034cf63b6d1e90c588db905fd6b567132885e7481976fa7adf847d887dedf"
+  },
+  {
+    "file": "pilot/favicon.svg",
+    "size": 308,
+    "sha": "59067eaa56643bf1a6757fb0e9ff2f490f9f25fa",
+    "sha256": "65d7c1ea60c76d75d988c9295c9ad1cf9749f52f6a68e3b9081c1e193fdccbce"
+  },
+  {
+    "file": "pilot/fonts/Lora-Regular.ttf",
+    "size": 135264,
+    "sha": "2d90e00ce224a2c3746179a4aad2c65279be7c83",
+    "sha256": "f70d28ebdad7f61b7701cab1d6fac8c8a03ab30f14b85e53e50b2c4a1a667c29"
+  },
+  {
+    "file": "pilot/fonts/SourceSans3-Regular.ttf",
+    "size": 431196,
+    "sha": "f63b2573a8d85c28fbe8fc15d732e88b381faa4c",
+    "sha256": "4644c81b86ec9caaa76b634889968ed3c4f4f52f054855933acc7c2b21e53b0f"
+  },
+  {
+    "file": "pilot/fonts/SourceSans3-SemiBold.ttf",
+    "size": 425904,
+    "sha": "14c1d7e8648d20cbabb8ab312b0ec3d89b47ea47",
+    "sha256": "a3f4f8dcf343a8f24dc61951de93f3ba1558b15cd250ba24af8a40e957081b7d"
+  },
+  {
+    "file": "pilot/fonts/lora-OFL.txt",
+    "size": 4423,
+    "sha": "ab2ab106f272cbda28040912339aacc462d87419",
+    "sha256": "1d9a970809ac804b582a6ce7f0ebc4e7fefcbfd7ff6299cad35ee656a21be716"
+  },
+  {
+    "file": "pilot/fonts/sourcesans3-OFL.txt",
+    "size": 4486,
+    "sha": "f5e261a9c5aa2833520c9bedc2e0ac0f867cfb39",
+    "sha256": "56af9b9c6715597e458284a474dc118a50a4150e9d547c70f7b4a33c3e6a9328"
+  },
+  {
+    "file": "pilot/index.html",
+    "size": 7936,
+    "sha": "a6a5019cd5214d48f683c9768024f4f6214c28f2",
+    "sha256": "942ec96678140abf2ab493caf1e7aa8d2ddb0b43938e47c9f542c42acdc6ccc4"
+  },
+  {
+    "file": "pilot/pools/density.js",
+    "size": 6364,
+    "sha": "1b3eef5abae82edbedca5252ebfe0bc5b1f39fbb",
+    "sha256": "5f34ed751cad068d6814a71b70be03faf48cf943badc1bc89dbe445501dc3ce3"
+  },
+  {
+    "file": "pilot/practice.js",
+    "size": 950,
+    "sha": "780eed25a68eb15808c598b849828fb6e7891751",
+    "sha256": "08a22c64355d1caf4646e8d472cead6fd1f02084e9259aa5de624a23ea83716b"
+  },
+  {
+    "file": "pilot/remedies/data.json",
+    "size": 32556,
+    "sha": "78b96144954e120ffc2f163d9d6006915c45b9ec",
+    "sha256": "f5ec72b6e30dffb822b760c63740b9bd49a30baf03e39d336c0bafc942b6e0fb"
+  },
+  {
+    "file": "pilot/remedies/finder.css",
+    "size": 6701,
+    "sha": "0416204c47aab63cfaa742d73ead5fe628ff0796",
+    "sha256": "b26815a5d6b9295602d9a4f5c323719565379d5379a47bba22ca29eccfe2b705"
+  },
+  {
+    "file": "pilot/remedies/finder.js",
+    "size": 2669,
+    "sha": "d810b9eed768cbc6ca8c323362f4b0586a9387e1",
+    "sha256": "f95eaa0cb4a4e73cc0020f06926189d0d079c853742ac702369484045e429f8c"
+  },
+  {
+    "file": "pilot/remedies/index.html",
+    "size": 58012,
+    "sha": "38a92582c5a1550123b91646d58c91ab0e1e2d50",
+    "sha256": "57a5205fa3634071338ac4b8c4a3875498ec2118db17c9c618e259745d494b87"
+  },
+  {
+    "file": "pilot/rules/index.html",
+    "size": 7441,
+    "sha": "3128234c4f6eedf4493cb6efa78fa5b869086d86",
+    "sha256": "a2fbcf55348a5b582f27989e9f7b5885ab6c4aeb5cfad1590b2e3b2997345f02"
+  },
+  {
+    "file": "pilot/share/correspondence.jpg",
+    "size": 91786,
+    "sha": "a715aaa2deab511e66aae7fdaa623a85b424f402",
+    "sha256": "feb31ac822991203b3e9304b0b98eec7269ffc5633b0680b77b4fc52578f14b2"
+  },
+  {
+    "file": "pilot/share/evidence.jpg",
+    "size": 93668,
+    "sha": "3ecb048c1fca3187817584906e1a6dfea9d7ab4d",
+    "sha256": "38ceb7080f7c37e63b63f58a5833e22afc9304a02335e9d7b19962c9384a993a"
+  },
+  {
+    "file": "pilot/share/home.jpg",
+    "size": 123868,
+    "sha": "50f9d7f3e7df865ac6924a85a1bd4f76cb7c88a3",
+    "sha256": "0f8f82b81aee1acdc071704c79c60346fafea146d0a2298970a93b82e668ac12"
+  },
+  {
+    "file": "pilot/share/remedies.jpg",
+    "size": 73312,
+    "sha": "19b3a2ebee5e960b02601be5836fee45eae05c5e",
+    "sha256": "d2bcc4c23c19aa96e46e046c78e229e85b1b8ade394304eeddfda2d99119d647"
+  },
+  {
+    "file": "pilot/share/rules.jpg",
+    "size": 104887,
+    "sha": "32421ca865f5e5106fa4b5f91c866d52be6f4fa1",
+    "sha256": "a2b48f35f61b42944a2fcb4262768494ebf31df41bd92679238aaebe50de28a8"
+  },
+  {
+    "file": "pilot/site.css",
+    "size": 5457,
+    "sha": "32620841ed963f91168a196df8a449f11c370d4c",
+    "sha256": "2b832e34b9156a8747ae8ff3f53a0313f0caa5820c369294a34115db163d8c8c"
+  },
+  {
+    "file": "pilot/tools.css",
+    "size": 1224,
+    "sha": "cf01980d7fa9592f838827efbf1b82bbefa222d4",
+    "sha256": "37d694a91ff6986256486ae41fabef86b19e16412560045ea35010cc0517f1c4"
+  }
+]
