@@ -1,0 +1,69 @@
+{
+  "release": "forms-20261221.1",
+  "verified_utc": "2026-12-21T10:39:34+00:00",
+  "repository": "Kapukai/kapukai-governance-site",
+  "branch": "release/forms-20261221",
+  "source_commit": "3c49be8dc6c19c00f48eb0155b975367f64239b5",
+  "source_root": "court-forms",
+  "deployed": {
+    "project": "kapukai-forms",
+    "id": "dpl_EiHAR7AyF48o5HFk63VTZ1XFMDnw",
+    "environment": "production",
+    "url": "https://kapukai-forms.vercel.app/forms/",
+    "state": "VERIFIED",
+    "verified": [
+      "Deployed source file IDs match both local SHA-1 digests and source bytes match GitHub.",
+      "Browser loaded the public map without a login, selected four entries and opened the Washington County interview in a separate tab."
+    ]
+  },
+  "files": {
+    "public/forms/index.html": {
+      "sha256": "ea1dbf0b23a26a6b8fff15d7903f95e2d6eced903d2cdd5331dc71197c6a8627",
+      "deployed_source_id": "f73dcb67c6684a1af4552dfc0b6e472578fda012"
+    },
+    "vercel.json": {
+      "sha256": "4e5c1bae787810678f6168f4731be72235742f9bd6cf7df472523a492f02492c",
+      "deployed_source_id": "c8b3ce161d9130fb5df94d78fb5d7331bf59b84c"
+    }
+  },
+  "branded": {
+    "owner": "Kapukai Governance Lab",
+    "canonical": "https://kapukai.org/forms/",
+    "short": "https://kapukai.org/forms",
+    "state": "HOLD",
+    "observed_short_http": 404,
+    "installed": [],
+    "todo": "Use existing trusted server access to install only public/forms/index.html at forms/index.html. Verify both URLs and the Oregon link before distribution."
+  },
+  "coverage": {
+    "states": 50,
+    "dc": 1,
+    "territories": 5,
+    "oregon_counties": 36,
+    "pilot": [
+      "washington-or"
+    ],
+    "official_resources": [
+      "multnomah-or"
+    ],
+    "research": [
+      "hillsborough-fl",
+      "chatsworth-ca"
+    ],
+    "automatic_filing": 0
+  },
+  "tests": [
+    "Label clicks 153 and 51 map-to-directory routes passed",
+    "Keyboard activation, 56 abbreviations, 7 other routes and 36 county names passed",
+    "PASS WA to OR and district selection require an explicit county",
+    "Aliases across both search boxes 42 and 27 Oregon districts passed",
+    "PASS 120 priority tabs at 12 widths. Zero external requests, script errors or client storage entries.",
+    "PASS three simulated mobile touch round trips.",
+    "PASS direct links to all four priority entries."
+  ],
+  "regression": "Before the fix, choosing Oregon from Washington state displayed one pilot link without a county choice. After the fix, both state and district selection leave zero links until the county is chosen.",
+  "exclusions": [
+    "No authority certification, individual filing, signatures or nationwide form generation.",
+    "External court sites may change. Automated monitoring remains off."
+  ]
+}
