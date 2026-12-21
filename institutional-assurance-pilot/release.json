@@ -1,0 +1,49 @@
+{
+  "release": "Institutional Assurance Pilot 0.1",
+  "source": "c32f663d5d14f789df45407a4c263d359122cd5b",
+  "vercel": {
+    "origin": "https://kapukai-assurance-pilot.vercel.app",
+    "deployment": "dpl_FDCDp6fCaHdzDWXw4EAXXp7mVcsg",
+    "alias": "https://kapukai-assurance-pilot.vercel.app/pilot/",
+    "status": "READY",
+    "target": "production",
+    "ready": "2026-12-21T10:16:17.601Z",
+    "signedOutFilesMatched": 75,
+    "manifest": "public.json",
+    "verification": "verify-public.json"
+  },
+  "branded": {
+    "origin": "https://kapukai.org",
+    "paths": [
+      "/pilot/",
+      "/pilot/evidence/",
+      "/pilot/remedies/",
+      "/pilot/correspondence/",
+      "/pilot/rules/"
+    ],
+    "operator": "Existing Kapukai web host administrator",
+    "status": "Pending authenticated installation. Website links and social distribution are held until the branded routes are verified.",
+    "verifiedInstalledFiles": null,
+    "expectedFiles": 72,
+    "manifest": "branded.json",
+    "publication": "Install the standalone pilot directory only after verifying the current home and staging the checked mirror. HTTPS check all 72 files, including CTA, dependencies, thumbnail and favicon. Roll back only matching bytes."
+  },
+  "studio": {
+    "version": 27,
+    "publicPaths": [
+      "/evidence/matrix",
+      "/remedies",
+      "/correspondence"
+    ],
+    "ownerOnly": [
+      "/authority/rounds/index.html"
+    ],
+    "signedOut": "Three public routes and the owner-only denial independently checked."
+  },
+  "testing": {
+    "releaseChecks": 51,
+    "studioChecks": 258,
+    "installerOffline": 20
+  },
+  "at": "2026-12-21T10:22:05.709Z"
+}
